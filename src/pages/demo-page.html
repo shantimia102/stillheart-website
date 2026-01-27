@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Still Heart Hero Prototype</title>
+  <style>
+    /* Base styles */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #F5F1E8; /* soft beige */
+      font-family: 'Georgia', serif;
+      overflow: hidden;
+      color: #595643;
+    }
+
+    .line {
+      position: absolute;
+      font-size: 4rem; /* very large */
+      font-weight: 300;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(50px);
+      white-space: nowrap;
+      animation-fill-mode: forwards;
+    }
+
+    /* Individual animation for each line */
+    @keyframes floatInOut {
+      0% { opacity: 0; transform: translateY(50px); }
+      10% { opacity: 1; transform: translateY(0); }
+      60% { opacity: 1; transform: translateY(-10px); }
+      100% { opacity: 0; transform: translateY(-20px); }
+    }
+
+    /* Anchor line at end */
+    .final {
+      opacity: 0;
+      transform: translateY(20px);
+      font-size: 3.5rem;
+      animation: finalFadeIn 2s forwards;
+      animation-delay: 7s;
+    }
+
+    @keyframes finalFadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="line" style="animation: floatInOut 2s ease-in-out 0s;">welcome to Still Heart</div>
+  <div class="line" style="animation: floatInOut 2s ease-in-out 2s;">online psychology practice</div>
+  <div class="line" style="animation: floatInOut 2s ease-in-out 4s;">offering a calm, collaborative space</div>
+  <div class="line" style="animation: floatInOut 2s ease-in-out 6s;">to explore your inner life</div>
+  <div class="line" style="animation: floatInOut 2s ease-in-out 8s;">relationships</div>
+  <div class="line" style="animation: floatInOut 2s ease-in-out 10s;">questions of meaning</div>
+
+  <div class="final">still heart, open mind</div>
+
+</body>
+</html>

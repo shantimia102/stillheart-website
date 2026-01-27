@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+@layer base {
+  :root {
+    /* Cara Mueller Therapy Brand Colors */
+    --background: 39 43% 98%; /* #FAFAFA */
+    --foreground: 49 18% 35%; /* #595643 */
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 49 18% 35%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 49 18% 35%;
+    --primary: 49 18% 35%; /* #595643 dark olive */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 21 27% 70%; /* #D2BDB4 light beige */
+    --secondary-foreground: 49 18% 35%;
+    --muted: 0 0% 98%; /* #FAFAFA very light gray */
+    --muted-foreground: 49 18% 35%;
+    --accent: 9 20% 64%; /* #A49E8E warm taupe */
+    --accent-foreground: 0 0% 100%;
+    --therapy-rose: 2 15% 61%; /* #A98786 muted rose */
+    --therapy-beige: 21 26% 72%; /* #D3BDB4 */
+    --therapy-warm: 17 22% 93%; /* #F1EFEE */
+    --therapy-sage: 49 18% 35%; /* #595643 */
+    --therapy-cream: 39 43% 97%; /* Very light cream wash - #F1EFEE equivalent */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 21 27% 85%;
+    --input: 21 27% 85%;
+    --ring: 9 20% 64%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  .dark {
+    --background: 49 18% 35%;
+    --foreground: 39 43% 98%;
+    --card: 49 18% 35%;
+    --card-foreground: 39 43% 98%;
+    --popover: 49 18% 35%;
+    --popover-foreground: 39 43% 98%;
+    --primary: 39 43% 98%;
+    --primary-foreground: 49 18% 35%;
+    --secondary: 49 25% 25%;
+    --secondary-foreground: 39 43% 98%;
+    --muted: 49 25% 25%;
+    --muted-foreground: 21 27% 70%;
+    --accent: 9 20% 64%;
+    --accent-foreground: 39 43% 98%;
+    --therapy-rose: 2 15% 45%;
+    --therapy-beige: 21 26% 55%;
+    --therapy-warm: 49 25% 25%;
+    --therapy-sage: 39 43% 98%;
+    --therapy-cream: 17 22% 90%; /* Dark mode cream overlay */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 39 43% 98%;
+    --border: 49 25% 25%;
+    --input: 49 25% 25%;
+    --ring: 9 20% 64%;
+    --sidebar-background: 49 18% 35%;
+    --sidebar-foreground: 39 43% 98%;
+    --sidebar-primary: 9 20% 64%;
+    --sidebar-primary-foreground: 39 43% 98%;
+    --sidebar-accent: 49 25% 25%;
+    --sidebar-accent-foreground: 39 43% 98%;
+    --sidebar-border: 49 25% 25%;
+    --sidebar-ring: 9 20% 64%;
+  }
+}
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+/* Custom font faces */
+@font-face {
+  font-family: 'Salty Feathers';
+  src: url('./assets/fonts/Salty_Feathers-Regular_Updated.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Amalfi Coast';
+  src: url('./assets/fonts/Amalfi-Coast.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+.font-amalfi {
+  font-family: 'Amalfi Coast', cursive !important;
+}

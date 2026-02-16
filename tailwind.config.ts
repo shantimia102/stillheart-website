@@ -64,10 +64,11 @@ export default {
         },
       },
       fontFamily: {
-        script: ['"Salty Feathers"', 'cursive'],
+        amalfi: ['Amalfi', 'cursive'],
         serif: ['"Playfair Display"', 'serif'],
         body: ['Nunito', 'sans-serif'],
         sans: ['Nunito', 'sans-serif'],
+        nunito: ['Nunito', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",

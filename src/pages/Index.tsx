@@ -10,18 +10,18 @@ const App = () => {
       
       {/* SEO / Social Preview */}
       <Helmet>
-        <title>Still Heart | Online Psychology Australia | Find Peace Within</title>
+        <title>Still Heart | Online Psychology Australia | Individual Therapy, Relationship Support, Spiritual Integration</title>
         <meta
           name="description"
-          content="Find peace within. AHPRA registered psychologists offering online therapy integrating psychology with contemplative wisdom. Individual, couples, spiritual integration, and joint sessions."
+          content="Find peace within. AHPRA registered psychologist offering online therapy integrating psychology with contemplative wisdom. For individuals, couples, spiritual integration."
         />
-        <meta name="keywords" content="Still Heart, online psychologist Australia, AHPRA registered psychologist, spiritual psychology, mindfulness therapy, contemplative psychology, couples therapy online, individual therapy, telehealth psychology, therapy for spiritual seekers" />
+        <meta name="keywords" content="Still Heart, online psychologist Australia, AHPRA registered psychologist, spiritual psychology, mindfulness therapy, contemplative psychology, couples therapy online, relationship support, individual therapy, telehealth psychology, therapy for spiritual seekers" />
         
         {/* Open Graph / Facebook */}
         <meta property="og:title" content="Still Heart | Online Psychology Australia | Find Peace Within" />
         <meta
           property="og:description"
-          content="Find peace within. AHPRA registered psychologists offering online therapy integrating psychology with contemplative wisdom."
+          content="Find peace within. AHPRA registered psychologist offering online therapy integrating psychology with contemplative wisdom."
         />
         <meta property="og:image" content="https://stillheart.space/OG-image.png" />
         <meta property="og:image:width" content="1200" />
@@ -50,7 +50,7 @@ const App = () => {
             "url": "https://stillheart.space",
             "logo": "https://stillheart.space/stillheart-logo.png",
             "image": "https://stillheart.space/OG-image.png",
-            "description": "AHPRA registered psychologists offering online therapy integrating psychology with contemplative wisdom. Serving clients across Australia and worldwide.",
+            "description": "AHPRA registered psychologist offering online therapy integrating psychology with contemplative wisdom. Serving clients across Australia.",
             "address": {
               "@type": "PostalAddress",
               "addressCountry": "Australia"
@@ -58,7 +58,7 @@ const App = () => {
             "email": "info@stillheart.space",
             "areaServed": ["Australia", "India", "USA", "UK", "Canada", "Singapore"],
             "availableLanguage": ["English"],
-            "hasCredential": "AHPRA Registered Psychologists",
+            "hasCredential": "AHPRA Registered Psychologist",
             "knowsAbout": [
               "Psychology",
               "Mindfulness",
@@ -84,11 +84,6 @@ const App = () => {
                 "@type": "Service",
                 "name": "Spiritual Integration Sessions",
                 "description": "Integration of spiritual experiences with psychological insight"
-              },
-              {
-                "@type": "Service",
-                "name": "Joint Sessions",
-                "description": "Sessions with both Cara and Gérard for comprehensive support"
               }
             ]
           }
@@ -147,7 +142,6 @@ const App = () => {
           <li>Individual therapy for self-discovery and personal growth</li>
           <li>Couples therapy for conscious relationships</li>
           <li>Spiritual integration sessions combining psychological and contemplative approaches</li>
-          <li>Joint sessions with both Cara and Gérard for comprehensive support</li>
           <li>Mindfulness and embodied practices</li>
           <li>Plant medicine preparation and integration support</li>
           <li>Online sessions via secure telehealth platform</li>

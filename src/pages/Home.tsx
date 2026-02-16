@@ -7,19 +7,16 @@ const Home = () => {
   const observerRef = useRef<IntersectionObserver | null>(null);
 
   useEffect(() => {
-    // Fade-in animation on scroll
     observerRef.current = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('fade-in-visible');
-          }
+          if (entry.isIntersecting) entry.target.classList.add("fade-in-visible");
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -100px 0px' }
+      { threshold: 0.05, rootMargin: "0px 0px -80px 0px" }
     );
 
-    const sections = document.querySelectorAll('.fade-in-section');
+    const sections = document.querySelectorAll(".fade-in-section");
     sections.forEach((section) => observerRef.current?.observe(section));
 
     return () => observerRef.current?.disconnect();
@@ -27,382 +24,433 @@ const Home = () => {
 
   return (
     <div className="min-h-screen bg-white font-body">
-      <style>{`
-        .fade-in-section {
-          opacity: 0;
-          transform: translateY(30px);
-          transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-        
-        .fade-in-visible {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      `}</style>
-
       <Helmet>
-        <title>Still Heart | Online Therapy Australia</title>
-        <meta name="description" content="Online psychological therapy for clarity, presence, and support through life's transitions." />
+        <title>Still Heart | Online Psychology</title>
+        <meta
+          name="description"
+          content="Still Heart is an online psychology practice offering individual therapy, relationship support, and contemplative integration. AHPRA registered psychologist."
+        />
+        <meta property="og:title" content="Still Heart | Online Psychology" />
+        <meta
+          property="og:description"
+          content="Online psychology offering individual therapy, relationship support, and contemplative integration."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://stillheart.space/" />
+        <meta property="og:image" content="https://stillheart.space/OG-image.png" />
+        <meta name="twitter:card" content="summary_large_image" />
       </Helmet>
 
       <Navigation />
 
-      {/* Hero Section */}
-<section className="h-screen relative flex flex-col">
-  {/* Background image */}
-  <div
-    className="absolute inset-0 bg-cover bg-center"
-    style={{
-      backgroundImage: "url('/hero-image.jpg')",
-      backgroundPosition: "center",
-    }}
-  >
+      {/* Hero Section - Enhanced with fade-in animation */}
+<section className="h-[75vh] sm:h-[85vh] md:h-screen relative flex flex-col overflow-hidden">
+  {/* Background images */}
+  <div className="absolute inset-0">
+    {/* Mobile image */}
+    <div
+      className="absolute inset-0 bg-cover bg-[center_top] md:bg-center md:hidden"
+      style={{ backgroundImage: "url('/hero-image-mobile.webp')" }}
+    />
+    
+    {/* Desktop image - FIXED */}
+    <img
+      src="/hero-image.webp"
+      alt="Still Heart Psychology"
+      className="absolute inset-0 w-full h-full object-cover hidden md:block"
+    />
+    
     {/* Overlay */}
     <div className="absolute inset-0 bg-white/45 md:bg-white/50 pointer-events-none" />
   </div>
 
-  {/* Hero content */}
-  <div className="relative z-10 flex flex-col flex-1 justify-between items-center px-6 pt-28 md:pt-32 lg:pt-36 pb-12 md:pb-16">
-    {/* Centered text */}
-    <div className="text-center">
-      {/* Small header */}
-      <p className="text-xs md:text-sm tracking-[0.2em] uppercase text-[#4A4738] mb-2">
-        Still Heart &bull; Online Psychology
-      </p>
+        {/* Hero content with fade-in */}
+        <div className="relative z-10 flex flex-col flex-1 justify-between items-center px-6 pt-28 md:pt-32 lg:pt-36 pb-12 md:pb-16">
+          <div className="text-center">
+            <p className="text-xs md:text-sm tracking-[0.2em] uppercase text-[#4A4738] mb-2">
+              Still Heart &bull; Online Psychology
+            </p>
 
-      {/* Large hero text */}
-      <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#4A4738] mb-4 leading-[1.2]">
-        Find peace within
-      </h1>
-    </div>
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#4A4738] mb-4 leading-[1.2]">
+              Find peace within
+            </h1>
+          </div>
 
-    {/* CTA at bottom */}
-    <a
-      href="/contact"
-      className="px-8 py-3 rounded-md bg-[#F5F1E8] text-[#3b3529] uppercase tracking-[0.18em] text-xs md:text-sm font-medium shadow-md shadow-black/10 hover:bg-white hover:shadow-lg hover:shadow-black/15 transition-all duration-300 inline-block"
-    >
-      REQUEST A SESSION
-    </a>
-  </div>
-</section>
+          <a
+            href="/contact"
+            className="px-8 py-3 rounded-md bg-[#F5F1E8] text-[#3b3529] uppercase tracking-[0.18em] text-xs md:text-sm font-medium shadow-md shadow-black/10 hover:bg-white hover:shadow-lg hover:shadow-black/15 transition-all duration-300 inline-block"
+          >
+            Request a Session
+          </a>
+        </div>
+      </section>
 
-{/* Paragraph below banner */}
-<section className="py-16 md:py-20 bg-[#4C4A3F] fade-in-section">
-  <div className="max-w-4xl mx-auto px-6 md:px-12 text-left">
-    <p className="text-lg md:text-xl text-[#F5F1E8] font-serif font-light leading-relaxed md:leading-loose tracking-wide">
-  Online psychology for adults and couples seeking support with daily challenges or a deeper exploration of self.
-  </p>
+      {/* Intro paragraph - Redesigned with soft gradient and subtle animation */}
+      <section className="py-20 md:py-24 bg-gradient-to-br from-[#F5F3EE] via-[#F8F6F2] to-[#FAF8F4] fade-in-section relative overflow-hidden">
+        {/* Subtle animated gradient overlay */}
+        <div className="absolute inset-0 opacity-30 animate-gradient-shift"></div>
+        
+        <div className="max-w-4xl mx-auto px-6 md:px-12 relative z-10">
+          <p className="text-xl md:text-2xl text-center text-[#595643] font-serif leading-relaxed md:leading-loose">
+            Online psychology for adults seeking support with{" "}
+            <span className="italic text-[#A98786]">everyday struggles</span> or{" "}
+            <span className="italic text-[#A98786]">deeper inner work</span>.
+          </p>
 
-  <p className="text-lg md:text-xl text-[#F5F1E8] font-serif font-normal leading-relaxed md:leading-relaxed tracking-wide mt-4">
-  Whether managing anxiety, depression, or relationship patterns, or reflecting on life, purpose, and spirituality - sessions create space for clarity, acceptance, and meaningful change.
-</p>
+          <p className="mt-8 text-base md:text-lg text-center text-[#595643]/90 leading-relaxed max-w-3xl mx-auto">
+            Whether managing{" "}
+            <span className="italic">anxiety</span>,{" "}
+            <span className="italic">depression</span>,{" "}
+            <span className="italic">trauma</span>, or{" "}
+            <span className="italic">relationship patterns</span>, or reflecting on{" "}
+            <span className="italic">life</span>,{" "}
+            <span className="italic">purpose</span>, and{" "}
+            <span className="italic">spirituality</span> - sessions create space for{" "}
+            <span className="font-medium text-[#A98786]">clarity</span>,{" "}
+            <span className="font-medium text-[#A98786]">acceptance</span>, and{" "}
+            <span className="font-medium text-[#A98786]">meaningful change</span>.
+          </p>
+        </div>
+      </section>
 
-  </div>
-</section>
-
-          {/* Image + Text Grid */}
-          <section className="py-16 md:py-20 bg-white fade-in-section">
-            <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-6xl">
-              <div className="grid md:grid-cols-2 gap-10 md:gap-14 items-stretch">
-
-                {/* Image column */}
-                <div className="relative flex items-center">
-                  <div className="relative w-full h-[240px] md:h-[480px] overflow-hidden">
-                    <img
-                      src="/lake-stones.jpg"
-                      alt="Peaceful lake with balanced stones"
-                      className="w-full h-full object-cover"
-                    />
-                    <div className="absolute inset-0 bg-[#F5F1E8]/40" />
-                  </div>
-                </div>
-
-                {/* Text column */}
-                <div className="flex items-center">
-                  <div className="space-y-4 text-[#595643] text-sm md:text-[15px] leading-relaxed md:leading-relaxed">
-                    <p>
-                      Here, therapy is a space where there is less pressure to manage, explain, or be different.
-                    </p>
-
-                    <p>
-                      Many of us spend years seeking peace in things that constantly change – achievements, relationships, circumstances far beyond our control.{" "}
-                      <span className="text-[#A98786] font-medium">
-                        You are welcomed – fully, exactly as you are.
-                      </span>
-                    </p>
-
-                    <p>
-                      Together, we notice the patterns you carry, the roles you have outgrown, and the questions that are beginning to ask themselves. We explore what sits beneath – the inherited stories, the protective armour, the places where you have set yourself aside.
-                    </p>
-
-                    <p>
-                      I bring a steady, psychologically grounded presence to support this process, while you remain the one who engages, notices, and chooses what unfolds.
-                    </p>
-
-                    <p>
-                      This is not about fixing yourself. It is about gently seeing what is here and exploring what becomes possible when{" "}
-                      <span className="text-[#A98786] font-medium">
-                        acceptance
-                      </span>{" "}
-                      begins to replace effort.
-                    </p>
-
-                    <p>
-                      Whether you come as an individual or a couple, seeking clarity in daily life, depth in relationship, or a place to reflect on what truly matters –{" "}
-                      <span className="text-[#A98786] font-medium">
-                        this space holds room for all of it.
-                      </span>
-                    </p>
-                  </div>
-                </div>
-
-              </div>
+      {/* Welcome Section - Image aligned with text bottom on desktop */}
+      <section className="pt-20 md:pt-24 pb-16 md:pb-20 bg-white fade-in-section">
+        <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-end">
+            {/* Image column - taller, aligned to bottom */}
+            <div className="relative overflow-hidden h-[320px] md:h-[540px] group">
+              <img
+                src="/intro.webp"
+                alt="Peaceful warm inviting cosy chair by the window with soft sunlight"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-[#FAF9F6]/20 pointer-events-none"></div>
             </div>
-          </section>
 
-          {/* Pull Quote */}
-          <section className="pt-10 md:pt-14 pb-20 md:pb-24 bg-white fade-in-section">
-            <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-3xl">
-
-              <div className="h-px bg-[#A98786]/40 w-1/4 mx-auto mb-10"></div>
-
-              <blockquote className="text-lg md:text-2xl text-center text-[#595643] leading-relaxed font-light italic">
-                In the quiet seeing of what you are, the need to become anything falls away.
-              </blockquote>
-
-              <div className="h-px bg-[#A98786]/40 w-1/4 mx-auto mt-10"></div>
-
-            </div>
-          </section>
-
-
-          {/* Offerings – compact cards + additional support */}
-          <section className="py-20 md:py-24 bg-[#F8F7F4] fade-in-section">
-            <div className="container mx-auto px-6 md:px-8 max-w-7xl">
-              {/* Heading */}
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-amalfi text-center text-[#A98786] mb-10 md:mb-12">
-                Offerings
+            {/* Text column */}
+            <div className="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-8">
+                Welcome
               </h2>
 
-              {/* Soft image band across top (optional, you can remove this if you prefer no image here) */}
-              <div className="relative h-[220px] md:h-[260px] mb-14 md:mb-16 overflow-hidden">
-                <img
-                  src="/offerings-banner.png"
-                  alt="Calm lake and mountains"
-                  className="w-full h-full object-cover"
-                  style={{ filter: 'sepia(0.2) brightness(1.05) saturate(0.9)' }}
-                />
-
-                {/* Cream overlay */}
-                <div className="absolute inset-0 bg-[#F5F1E8]/55" />
-
-                {/* Banner text, positioned lower */}
-                <div className="absolute inset-0 flex items-end justify-center pb-8 md:pb-10">
-                  <p className="text-center text-sm md:text-base text-[#595643] max-w-2xl px-6 leading-relaxed">
-                    A space for steady, reflective support where psychology and contemplative practice meet,
-                    tailored to the realities of your daily life.
-                  </p>
-                </div>
-              </div>
-            </div>  
-
-
-              {/* Main offerings – 3 cards */}
-<div className="grid md:grid-cols-3 gap-8 md:gap-10 mb-14 md:mb-16 fade-in-section">
-  {/* Individual Support */}
-  <div className="bg-white shadow-sm p-7 md:p-8 flex flex-col h-full">
-    <h3 className="text-lg md:text-xl font-serif text-[#A98786] mb-6 text-center">
-      Individual Support
-    </h3>
-
-    <div className="relative w-full h-40 md:h-44 mb-6">
-      <img
-        src="/individual-therapy-home.jpg"
-        alt="Individual therapy and deeper practices"
-        className="w-full h-full object-cover"
-        style={{ filter: 'sepia(0.2) brightness(1.05) saturate(0.9)' }}
-      />
-      <div className="absolute inset-0 bg-[#F5F1E8]/30" />
-    </div>
-
-    <p className="text-[#595643] text-sm md:text-base leading-relaxed mb-6">
-      One-to-one sessions to explore patterns, beliefs, and habits that shape your experience,
-      supporting steadiness, authenticity, and a clearer sense of self.
-    </p>
-
-    <a
-      href="/offerings#individual-support"
-
-      className="mt-auto inline-flex items-center text-[#A98786] text-xs md:text-sm uppercase tracking-[0.12em] hover:text-[#8C8779] transition-colors duration-300"
-    >
-      Learn More <span className="ml-2">→</span>
-    </a>
-  </div>
-
-  {/* Spiritual Integration */}
-  <div className="bg-white shadow-sm p-7 md:p-8 flex flex-col h-full">
-    <h3 className="text-lg md:text-xl font-serif text-[#A98786] mb-6 text-center">
-      Spiritual Integration
-    </h3>
-
-    <div className="relative w-full h-40 md:h-44 mb-6">
-      <img
-        src="/white-lotus.jpg"
-        alt="Spiritual integration and therapy"
-        className="w-full h-full object-cover"
-        style={{ filter: 'sepia(0.2) brightness(1.05) saturate(0.9)' }}
-      />
-      <div className="absolute inset-0 bg-[#F5F1E8]/30" />
-    </div>
-
-    <p className="text-[#595643] text-sm md:text-base leading-relaxed mb-6">
-      Support for weaving your spiritual or contemplative practice into everyday life, so insight
-      and devotion can sit alongside work, relationships, and responsibilities.
-    </p>
-
-    <a
-      href="/offerings#spiritual-support"
-      className="mt-auto inline-flex items-center text-[#A98786] text-xs md:text-sm uppercase tracking-[0.12em] hover:text-[#8C8779] transition-colors duration-300"
-    >
-      Learn More <span className="ml-2">→</span>
-    </a>
-  </div>
-
-  {/* Relationship Support */}
-  <div className="bg-white shadow-sm p-7 md:p-8 flex flex-col h-full">
-    <h3 className="text-lg md:text-xl font-serif text-[#A98786] mb-6 text-center">
-      Relationship Support
-    </h3>
-
-    <div className="relative w-full h-40 md:h-44 mb-6">
-      <img
-        src="/couples-therapy-home.jpg"
-        alt="Relationship therapy and support"
-        className="w-full h-full object-cover"
-        style={{ filter: 'sepia(0.2) brightness(1.05) saturate(0.9)' }}
-      />
-      <div className="absolute inset-0 bg-[#F5F1E8]/30" />
-    </div>
-
-    <p className="text-[#595643] text-sm md:text-base leading-relaxed mb-6">
-      For individuals and couples who wish to relate with more honesty, care, and understanding,
-      and to gently work with repeating patterns in connection.
-    </p>
-
-    <a
-      href="/offerings#relationship-support"
-      className="mt-auto inline-flex items-center text-[#A98786] text-xs md:text-sm uppercase tracking-[0.12em] hover:text-[#8C8779] transition-colors duration-300"
-    >
-      Learn More <span className="ml-2">→</span>
-    </a>
-  </div>
-</div>
-
-
-              {/* Additional support + guided practice note */}
-              <div className="fade-in-section">
-                <div className="max-w-4xl mx-auto text-center mb-4">
-                  <h4 className="text-sm md:text-base tracking-[0.18em] uppercase text-[#A98786] mb-3">
-                    Additional areas of support
-                  </h4>
-                  <div className="max-w-3xl mx-auto text-sm md:text-base text-[#595643] leading-relaxed text-left">
-  <p className="mb-4">
-    Within the scope of general psychological support, there is also room for tender
-    conversations around experiences that can be hard to hold alone.
-  </p>
-
-  <ul className="space-y-2 list-disc list-outside pl-8 marker:text-[#A98786]">
-    <li>
-      <span className="font-medium">
-        Facing death, loss, and end-of-life transitions
-      </span>
-      , and the questions of meaning they bring.
-    </li>
-    <li>
-      <span className="font-medium">
-        Preparation and integration for plant medicine
-      </span>
-      {' '}in legal settings, with an emphasis on psychological safety and integration into daily life.
-    </li>
-  </ul>
-</div>
-
-                <div className="max-w-3xl mx-auto text-center mt-6">
-                  <p className="text-[#595643] text-xs md:text-sm leading-relaxed italic">
-                    Any session can be extended to include a 20‑minute guided practice in meditation, pranayama,
-                    or gentle embodiment, where this feels supportive.
-                  </p>
-                </div>
-                <div className="mt-6">
-  <a
-    href="/offerings#additional-support"
-    className="inline-flex items-center text-[#A98786] text-xs md:text-sm uppercase tracking-[0.12em] hover:text-[#8C8779] transition-colors duration-300"
-  >
-    Learn More <span className="ml-2">→</span>
-  </a>
-</div>
-
-              </div>
-            </div>
-          </section>
-
-
-          {/* How It Works - Minimal */}
-          <section className="py-20 md:py-24 bg-[#F8F7F4] fade-in-section">
-            <div className="container mx-auto px-6 md:px-12 lg:px-20 max-w-6xl">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-amalfi text-center text-[#A98786] mb-12">
-                How It&nbsp;&nbsp;&nbsp;Works
-              </h2>
-
-              <p className="text-center text-base md:text-lg text-[#595643] max-w-3xl mx-auto mb-14">
-                Online sessions for clients in Australia and worldwide via secure video platform.
+              <p>
+                Here, you can put down all the{" "}
+                <span className="italic">roles</span>,{" "}
+                <span className="italic">pressures</span>,{" "}
+                <span className="italic">beliefs</span> and{" "}
+                <span className="italic">expectations</span>.{" "}
+                <span className="font-semibold text-[#A98786]">This is a space to breathe, to be</span> - exactly as you are.
               </p>
 
-              <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-center mb-16">
-                <div className="relative h-[400px] md:h-[500px]">
-                  <img
-                    src="/feet-sand.jpg"
-                    alt="Taking the first step"
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-[#F5F1E8]/50"></div>
-                </div>
+              <p>
+                You do not need to have anything figured out.{" "}
+                <span className="font-semibold text-[#A98786]">You just need to begin.</span>{" "}
+                The rest will become clearer when you're given the time, space and support to pause and be present.
+              </p>
 
-                <div className="space-y-8">
-                  <div>
-                    <h3 className="text-xl md:text-2xl font-serif text-[#595643] mb-3">1. Book Your Session</h3>
-                    <p className="text-base text-[#8C8779] leading-relaxed">
-                      Access the bookings portal, select a service, and schedule your session.
-                    </p>
-                  </div>
+              <p>
+                Still Heart Psychology offers online support for adults working with{" "}
+                <span className="font-semibold text-[#A98786]">anxiety</span>,{" "}
+                <span className="font-semibold text-[#A98786]">depression</span>,{" "}
+                <span className="font-semibold text-[#A98786]">trauma</span>,{" "}
+                <span className="font-semibold text-[#A98786]">relationship patterns</span>,{" "}
+                <span className="font-semibold text-[#A98786]">life transitions</span>, and{" "}
+                <span className="font-semibold text-[#A98786]">questions of meaning and spirituality</span>.{" "}
+                The approach integrates evidence-based, trauma-informed psychology with contemplative wisdom -{" "}
+                <span className="italic">not to fix you</span>, but to create safety and space to work at the root of what you’re facing.
+              </p>
 
-                  <div>
-                    <h3 className="text-xl md:text-2xl font-serif text-[#595643] mb-3">2. Join the Wait Room</h3>
-                    <p className="text-base text-[#8C8779] leading-relaxed">
-                      Click the link in your confirmation email to join our secure virtual wait room.
-                    </p>
-                  </div>
-
-                  <div>
-                    <h3 className="text-xl md:text-2xl font-serif text-[#595643] mb-3">3. Begin Your Work</h3>
-                    <p className="text-base text-[#8C8779] leading-relaxed">
-                      From the comfort of your own space, we explore what matters most to you.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="text-center">
-                <a href="/contact" className="inline-block px-8 py-3 bg-[#A98786] text-white uppercase tracking-wider text-sm hover:bg-[#8C8779] transition-all duration-300">
-                                    Request a Session
-                </a>
-              </div>
+              <p>
+                Sometimes, the first step is the hardest.{" "}
+                <span className="font-semibold text-[#A98786]">When you are ready, reach out.</span>
+              </p>
             </div>
-          </section>
-
-          <Footer />
+          </div>
         </div>
-      );
+      </section>
+
+      {/* Who I work with */}
+      <section className="py-20 md:py-24 bg-[#FAF9F6] fade-in-section">
+        <div className="max-w-3xl mx-auto px-6 md:px-12">
+          <p className="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-5 text-center">
+            Who I Work With
+          </p>
+
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] mb-10 text-center">
+            You are welcome here
+          </h2>
+
+          <p className="text-[15px] md:text-base leading-relaxed text-[#595643] mb-6">
+            I work with adults who are feeling the weight of everyday life or an inner pull toward deeper change.
+          </p>
+
+          <p className="text-[15px] md:text-base leading-relaxed text-[#595643] mb-4">
+            This may include those who:
+          </p>
+
+          <ul className="space-y-3 text-[15px] md:text-base leading-relaxed text-[#595643] mb-8 ml-1">
+            <li className="flex items-start gap-3">
+              <span className="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Feel anxious, low, or overwhelmed and want steadier ground.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Notice painful or repeating patterns in relationships.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Are navigating grief, illness, or significant life transitions.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Live with the effects of past trauma and are seeking safety and integration.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Are curious about how therapy can sit alongside contemplative or spiritual practice.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Sense that "something isn't right" or "something is missing," even if it's hard to name.</span>
+            </li>
+          </ul>
+
+          <p className="text-[15px] md:text-base leading-relaxed text-[#595643] italic">
+            You do not need to fit a particular box. If you recognise yourself in even a part of this, you are welcome here.
+          </p>
+        </div>
+      </section>
+
+      {/* Quote section - Still and grounded with paper texture */}
+      <section className="py-24 md:py-32 bg-white fade-in-section relative overflow-hidden">
+        {/* Paper texture background - stays still as page scrolls */}
+        <div 
+          className="absolute inset-0 opacity-40 bg-cover bg-center"
+          style={{
+            backgroundImage: `url('/paper.webp')`,
+            backgroundAttachment: 'fixed'
+          }}
+        />
+        
+        <div className="relative container mx-auto px-6 md:px-12 max-w-4xl text-center">
+          <div className="mx-auto max-w-3xl">
+            <blockquote className="text-xl md:text-2xl lg:text-3xl text-[#595643] leading-relaxed font-serif italic">
+              In the quiet seeing of what you are, the need to become anything falls away.
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      {/* Offerings */}
+      <section className="py-20 md:py-28 bg-white fade-in-section">
+        <div className="container mx-auto px-6 md:px-10 max-w-6xl">
+          <h2 className="text-4xl md:text-5xl font-amalfi text-center text-[#A98786] tracking-tight mb-8">
+            Offerings
+          </h2>
+
+          <p className="text-base md:text-lg text-[#595643] leading-relaxed max-w-2xl mx-auto text-center mb-16 md:mb-20">
+            Thoughtful, evidence-based support for individuals, couples, and those integrating
+            contemplative practice into daily life.
+          </p>
+
+          <div className="grid gap-8 md:gap-8 lg:gap-10 md:grid-cols-3">
+            {/* Individual Support */}
+            <article className="bg-[#FAF9F6] p-6 md:p-7 flex flex-col items-center text-center shadow-sm hover:shadow-lg transition-all duration-700">
+              <div className="relative w-full mx-auto mb-6 group">
+                <div className="overflow-hidden">
+                  <img
+                    src="/individual-therapy-home.webp"
+                    alt="Individual psychology therapy"
+                    className="w-full h-64 md:h-72 object-cover transform transition-transform duration-1000 ease-out group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#FAF9F6]/30 to-transparent pointer-events-none" />
+              </div>
+
+              <div className="mb-4">
+                <h3 className="text-lg md:text-xl font-amalfi text-[#A98786] mb-2 whitespace-nowrap">
+                  Individual Support
+                </h3>
+              </div>
+
+              <p className="text-[#595643] text-sm md:text-[15px] leading-relaxed mb-6">
+                One-to-one sessions to explore patterns, beliefs, and habits that shape your
+                experience, supporting steadiness, authenticity, and a clearer sense of self.
+              </p>
+
+              <a
+                href="/offerings#individual-support"
+                className="mt-auto inline-flex items-center text-[#A98786] text-xs uppercase tracking-[0.16em] hover:text-[#8C8779] transition-colors duration-300 font-medium"
+              >
+                Learn More <span className="ml-2">→</span>
+              </a>
+            </article>
+
+            {/* Spiritual Integration */}
+            <article className="bg-[#FAF9F6] p-6 md:p-7 flex flex-col items-center text-center shadow-sm hover:shadow-lg transition-all duration-700">
+              <div className="relative w-full mx-auto mb-6 group">
+                <div className="overflow-hidden">
+                  <img
+                    src="/white-lotus.webp"
+                    alt="Spiritual integration and therapy"
+                    className="w-full h-64 md:h-72 object-cover transform transition-transform duration-1000 ease-out group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#FAF9F6]/30 to-transparent pointer-events-none" />
+              </div>
+
+              <div className="mb-4">
+                <h3 className="text-lg md:text-xl font-amalfi text-[#A98786] mb-2 whitespace-nowrap">
+                  Spiritual Integration
+                </h3>
+              </div>
+
+              <p className="text-[#595643] text-sm md:text-[15px] leading-relaxed mb-6">
+                Support for weaving contemplative or spiritual practice into everyday life, allowing
+                insight and devotion to sit alongside ordinary responsibilities.
+              </p>
+
+              <a
+                href="/offerings#spiritual-support"
+                className="mt-auto inline-flex items-center text-[#A98786] text-xs uppercase tracking-[0.16em] hover:text-[#8C8779] transition-colors duration-300 font-medium"
+              >
+                Learn More <span className="ml-2">→</span>
+              </a>
+            </article>
+
+            {/* Relationship Support */}
+            <article className="bg-[#FAF9F6] p-6 md:p-7 flex flex-col items-center text-center shadow-sm hover:shadow-lg transition-all duration-700">
+              <div className="relative w-full mx-auto mb-6 group">
+                <div className="overflow-hidden">
+                  <img
+                    src="/couples-therapy-home.webp"
+                    alt="Relationship therapy and support"
+                    className="w-full h-64 md:h-72 object-cover transform transition-transform duration-1000 ease-out group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#FAF9F6]/30 to-transparent pointer-events-none" />
+              </div>
+
+              <div className="mb-4">
+                <h3 className="text-lg md:text-xl font-amalfi text-[#A98786] mb-2 whitespace-nowrap">
+                  Relationship Support
+                </h3>
+              </div>
+
+              <p className="text-[#595643] text-sm md:text-[15px] leading-relaxed mb-6">
+                For individuals and couples who wish to relate with more honesty and care, gently
+                working with repeating relational patterns.
+              </p>
+
+              <a
+                href="/offerings#relationship-support"
+                className="mt-auto inline-flex items-center text-[#A98786] text-xs uppercase tracking-[0.16em] hover:text-[#8C8779] transition-colors duration-300 font-medium"
+              >
+                Learn More <span className="ml-2">→</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* How it works - Improved spacing and aligned text */}
+      <section className="py-24 md:py-32 bg-[#FAF9F6] fade-in-section">
+        <div className="container mx-auto max-w-5xl px-6 md:px-10 text-center">
+          <p className="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-5">
+            HOW IT WORKS
+          </p>
+
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] mb-16 md:mb-20">
+            Online sessions from your own space
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-12 md:gap-10 mb-16 text-left md:text-center">
+            <div className="flex flex-col">
+              <h3 className="text-sm md:text-base font-semibold tracking-[0.18em] uppercase text-[#A98786] mb-4 min-h-[2.5rem] flex items-center justify-start md:justify-center">
+                1. Send a request
+              </h3>
+              <p className="text-sm md:text-base text-[#595643]/80 leading-relaxed">
+                Use the enquiry form to let me know the type of session you are seeking, along with a few days and times that may work for you.
+              </p>
+            </div>
+
+            <div className="flex flex-col">
+              <h3 className="text-sm md:text-base font-semibold tracking-[0.18em] uppercase text-[#A98786] mb-4 min-h-[2.5rem] flex items-center justify-start md:justify-center">
+                2. Booking confirmation
+              </h3>
+              <p className="text-sm md:text-base text-[#595643]/80 leading-relaxed">
+                I will review your request and be in touch by email to confirm a session time. Once confirmed, you will receive the secure link for your online session.
+              </p>
+            </div>
+
+            <div className="flex flex-col">
+              <h3 className="text-sm md:text-base font-semibold tracking-[0.18em] uppercase text-[#A98786] mb-4 min-h-[2.5rem] flex items-center justify-start md:justify-center">
+                3. Join your session
+              </h3>
+              <p className="text-sm md:text-base text-[#595643]/80 leading-relaxed">
+                On the day, click the link in your email to enter the secure telehealth portal. From the comfort of your own space, we explore what matters most to you.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="/contact"
+            className="inline-flex items-center px-8 py-3 rounded-md bg-[#A98786] text-white uppercase tracking-[0.18em] text-xs md:text-sm font-medium shadow-md shadow-black/10 hover:bg-[#8F706F] hover:shadow-lg hover:shadow-black/15 transition-all duration-300"
+          >
+            Request a Session
+          </a>
+        </div>
+      </section>
+
+      <Footer />
+
+      <style>{`
+        /* Fade-in animations */}
+        .fade-in-section {
+          opacity: 0;
+          transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .fade-in-visible {
+          opacity: 1;
+        }
+
+        /* Hero fade-in */
+        .hero-fade-in {
+          animation: heroFadeIn 1.5s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+        }
+        @keyframes heroFadeIn {
+          from {
+            opacity: 0;
+            transform: translateY(20px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        /* Gradient shift animation for intro section */
+        .animate-gradient-shift {
+          animation: gradientShift 15s ease-in-out infinite;
+        }
+        @keyframes gradientShift {
+          0%, 100% { opacity: 0.2; }
+          50% { opacity: 0.4; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .hero-fade-in,
+          .animate-gradient-shift {
+            animation: none;
+          }
+        }
+      `}</style>
+    </div>
+  );
 };
 
 export default Home;

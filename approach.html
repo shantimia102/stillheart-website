@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGNM987H1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'analytics_storage': 'denied' });
+    gtag('config', 'G-CGNM987H1E');
+  </script>
+
+  <!-- Primary Meta -->
+  <title>Approach | Still Heart Psychology</title>
+  <meta name="description" content="The philosophical and contemplative foundations that inform Still Heart Psychology's approach to therapeutic work." />
+  <meta name="author" content="Cara Mueller" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Approach | Still Heart Psychology" />
+  <meta property="og:description" content="The philosophical and contemplative foundations that inform Still Heart Psychology's approach to therapeutic work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stillheart.space/approach" />
+  <meta property="og:image" content="https://stillheart.space/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Still Heart Online Psychology" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Approach | Still Heart Psychology" />
+  <meta name="twitter:description" content="The philosophical and contemplative foundations that inform Still Heart Psychology's approach to therapeutic work." />
+  <meta name="twitter:image" content="https://stillheart.space/og-image.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="/fonts/Amalfi-Coast.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            amalfi: ['Amalfi', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            body: ['Nunito', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="min-h-screen bg-white font-body">
+
+  <!-- Announcement Banner -->
+  <div id="announcement-banner" class="announcement-banner" style="display:none;">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between gap-4">
+        <div class="flex-1 text-center">
+          <p class="text-sm md:text-base font-body">
+            <span class="font-medium">Currently accepting new clients for 2026</span>
+            <span class="hidden sm:inline"> &bull; Online sessions available</span>
+          </p>
+        </div>
+        <button id="banner-close" class="close-btn" aria-label="Close announcement">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav-fixed" style="top:0;">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-3">
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-2 md:gap-3 hover:opacity-80 transition-opacity group">
+          <img src="/stillheart-logo.png" alt="Still Heart logo" class="w-8 h-8 md:w-10 md:h-10 lg:w-11 lg:h-11 opacity-90 group-hover:opacity-100 transition-opacity" />
+          <span class="text-lg md:text-xl lg:text-2xl font-serif text-[#C6A45E]">Still Heart Psychology</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="desktop-nav hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="/" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">HOME</a>
+          <a href="/offerings" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">OFFERINGS</a>
+          <div class="relative nav-about-group">
+            <button class="text-xs lg:text-sm tracking-widest text-[#C6A45E] nav-link-active flex items-center gap-1">
+              ABOUT
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="nav-dropdown">
+              <a href="/about">Meet Me</a>
+              <a href="/approach" class="active">Approach</a>
+              <a href="/pricing">Pricing &amp; Policies</a>
+            </div>
+          </div>
+          <a href="/blog" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">WRITINGS</a>
+          <a href="/contact" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">CONTACT</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex flex-col py-6 px-6 space-y-2">
+          <a href="/" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">HOME</a>
+          <a href="/offerings" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">OFFERINGS</a>
+          <div class="border-b border-gray-100">
+            <div class="text-xs tracking-widest text-gray-400 py-2 pl-4">ABOUT</div>
+            <a href="/about" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Meet Me</a>
+            <a href="/approach" class="text-sm tracking-wide py-3 block text-[#C6A45E] font-medium border-l-2 border-[#A98786] pl-6">Approach</a>
+            <a href="/pricing" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Pricing &amp; Policies</a>
+          </div>
+          <a href="/blog" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">WRITINGS</a>
+          <a href="/contact" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">CONTACT</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section — Full-screen, image only, no text -->
+  <section class="h-screen relative overflow-hidden">
+    <img src="/approach-hero.webp" alt="Approach" class="absolute inset-0 w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-[#FAF9F6]/50 pointer-events-none"></div>
+  </section>
+
+  <!-- The Still Heart — Title Section -->
+  <section class="py-20 md:py-24 bg-white text-center">
+    <div class="max-w-4xl mx-auto px-6 md:px-12">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-amalfi text-[#A98786] mb-6">The Still Heart</h1>
+      <div class="w-24 h-px bg-[#A98786]/30 mx-auto"></div>
+    </div>
+  </section>
+
+  <!-- Opening Lines -->
+  <section class="pb-12 md:pb-16 bg-white fade-in-section">
+    <div class="max-w-3xl mx-auto px-6 md:px-12 text-center">
+      <p class="text-2xl md:text-3xl font-serif text-[#595643] leading-relaxed mb-6">
+        Peace is not something to be found.
+      </p>
+      <p class="text-2xl md:text-3xl font-serif text-[#595643] leading-relaxed">
+        It's what remains when we stop searching.
+      </p>
+    </div>
+  </section>
+
+  <!-- Breathing Space -->
+  <div class="h-16 md:h-20 bg-white"></div>
+
+  <!-- Elegant Gradient Divider -->
+  <div class="flex items-center justify-center py-4 bg-white">
+    <div class="w-full max-w-md h-px bg-gradient-to-r from-transparent via-[#A98786]/30 to-transparent"></div>
+  </div>
+
+  <!-- The Ground -->
+  <section class="py-20 md:py-24 bg-white fade-in-section">
+    <div class="container mx-auto px-6 md:px-12 lg:px-20 max-w-6xl">
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] text-center mb-12 md:mb-16">The Ground</h2>
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p>
+            This work is rooted in more than clinical training. It grows from years of personal practice in <span class="font-semibold text-[#A98786]">meditation</span>, <span class="font-semibold text-[#A98786]">yoga</span>, and the non-dual teachings of <span class="font-semibold text-[#A98786]">Advaita Vedanta</span>.
+          </p>
+          <p>
+            These traditions point to the same simple truth: that peace is not something we need to create. It is already here, beneath the noise, the striving, the self-doubt. The therapeutic space becomes a place to reconnect with what has never actually been lost.
+          </p>
+          <p>
+            Evidence-based, trauma-informed psychology provides the framework. Contemplative practice provides the depth. Together, they allow us to work not just with the mind, but with the whole of your experience.
+          </p>
+        </div>
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[480px]">
+          <img src="/approach-ground.webp" alt="The Ground — contemplative foundations" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/10 pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="flex items-center justify-center py-4 bg-white">
+    <div class="w-full max-w-md h-px bg-gradient-to-r from-transparent via-[#A98786]/30 to-transparent"></div>
+  </div>
+
+  <!-- The Practice -->
+  <section class="py-20 md:py-24 bg-white fade-in-section">
+    <div class="container mx-auto px-6 md:px-12 lg:px-20 max-w-6xl">
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] text-center mb-12 md:mb-16">The Practice</h2>
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[480px]">
+          <img src="/approach-hands.webp" alt="The Practice — therapeutic work" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/10 pointer-events-none"></div>
+        </div>
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p>
+            In session, I welcome everything — the confusion, the grief, the anger, the numbness. Nothing needs to be cleaned up before you arrive.
+          </p>
+          <p>
+            We work gently with the <span class="font-semibold text-[#A98786]">masks</span> that have formed over time — the roles, the defences, the stories we've learned to tell ourselves. Not to tear them away, but to see them clearly, so they can soften on their own.
+          </p>
+          <p>
+            This is not about fixing. It is about <span class="font-semibold text-[#A98786]">creating safety</span> — enough safety to be honest, to feel what has been unfelt, and to discover what is already whole beneath the hurt.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="flex items-center justify-center py-4 bg-white">
+    <div class="w-full max-w-md h-px bg-gradient-to-r from-transparent via-[#A98786]/30 to-transparent"></div>
+  </div>
+
+  <!-- The Return -->
+  <section class="py-20 md:py-24 bg-white fade-in-section">
+    <div class="container mx-auto px-6 md:px-12 lg:px-20 max-w-6xl">
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] text-center mb-12 md:mb-16">The Return</h2>
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p>
+            Healing is not a destination. It is a <span class="font-semibold text-[#A98786]">returning</span> — again and again — to the present moment, to the body, to the quiet awareness that holds all experience.
+          </p>
+          <p>
+            Over time, the need to escape or to become someone else begins to fall away. What remains is a simpler, steadier way of being — more honest, more open, more at ease with life as it actually is.
+          </p>
+          <p>
+            This is the return. Not to somewhere new, but to what was always here. <span class="font-semibold text-[#A98786]">The still heart of your own presence.</span>
+          </p>
+        </div>
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[480px]">
+          <img src="/approach-closing.webp" alt="The Return — presence and peace" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/10 pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Carousel -->
+  <section class="py-24 md:py-32 bg-white fade-in-section relative overflow-hidden">
+    <div class="absolute inset-0 opacity-40 bg-cover bg-center" style="background-image: url('/paper.webp'); background-attachment: fixed;"></div>
+    <div class="relative container mx-auto px-6 md:px-12 max-w-4xl">
+      <div id="quote-carousel">
+        <!-- Hidden quote data elements -->
+        <span class="hidden" data-quote="The peace you are looking for is not somewhere else. It is here, in the seeing itself." data-author="Rupert Spira"></span>
+        <span class="hidden" data-quote="Wisdom tells me I am nothing. Love tells me I am everything. And between the two my life flows." data-author="Nisargadatta Maharaj"></span>
+        <span class="hidden" data-quote="The mind creates the abyss, the heart crosses it." data-author="Nisargadatta Maharaj"></span>
+        <span class="hidden" data-quote="You need not get at it, for you are it." data-author="Nisargadatta Maharaj"></span>
+        <span class="hidden" data-quote="Your own Self-realization is the greatest service you can render the world." data-author="Ramana Maharshi"></span>
+        <span class="hidden" data-quote="Happiness is your nature. It is not wrong to desire it. What is wrong is seeking it outside when it is inside." data-author="Ramana Maharshi"></span>
+        <span class="hidden" data-quote="You are the sky. Everything else is just the weather." data-author="Pema Ch&ouml;dr&ouml;n"></span>
+        <span class="hidden" data-quote="In the end, only three things matter: how much you loved, how gently you lived, and how gracefully you let go of things not meant for you." data-author="Buddha"></span>
+        <span class="hidden" data-quote="Nothing can harm you as much as your own thoughts unguarded." data-author="Buddha"></span>
+        <span class="hidden" data-quote="Who is it that loves and who that suffers? He alone stages a play with Himself." data-author="Anandamayi Ma"></span>
+        <span class="hidden" data-quote="Be what you are. There is nothing to become. The entire effort of a so-called spiritual life is just to let go." data-author="Jean Klein"></span>
+
+        <!-- Visible carousel area -->
+        <div class="text-center transition-opacity duration-500" style="opacity:1;">
+          <blockquote id="carousel-text" class="text-xl md:text-2xl lg:text-3xl text-[#595643] leading-relaxed font-serif italic mb-6"></blockquote>
+          <p id="carousel-author" class="text-sm md:text-base text-[#A98786] tracking-wide"></p>
+        </div>
+
+        <!-- Navigation buttons -->
+        <div class="flex items-center justify-center gap-8 mt-10">
+          <button id="carousel-prev" aria-label="Previous quote" class="text-[#A98786]/60 hover:text-[#A98786] transition-colors duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button id="carousel-next" aria-label="Next quote" class="text-[#A98786]/60 hover:text-[#A98786] transition-colors duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="py-20 md:py-28 bg-[#FAF9F6] fade-in-section">
+    <div class="max-w-3xl mx-auto px-6 md:px-12 text-center">
+      <p class="text-xl md:text-2xl font-serif text-[#595643] leading-relaxed mb-10">
+        If this approach resonates with you, I would be honoured to walk alongside you.
+      </p>
+      <a href="/contact" class="btn-cta">
+        Request a Session
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#F5F1E8]">
+    <div class="container mx-auto px-6 md:px-8 lg:px-12 max-w-7xl py-10 md:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-12 mb-8">
+        <!-- Left Column — Navigation -->
+        <div class="flex flex-col space-y-2 text-sm text-[#595643]">
+          <a href="/">Home</a>
+          <a href="/offerings">Offerings</a>
+          <a href="/about">About</a>
+          <a href="/approach">Approach</a>
+          <a href="/contact">Contact</a>
+        </div>
+
+        <!-- Centre Column — Logo & Info -->
+        <div class="flex flex-col items-center text-center space-y-3">
+          <img src="/stillheart-logo.png" alt="Still Heart Logo" class="h-12 w-auto" />
+          <p class="text-sm text-[#595643] uppercase tracking-wider">Still Heart | Online Psychology Services</p>
+          <p class="text-xs text-[#8C8779]">AHPRA Registration: PSY0002548169</p>
+          <p class="text-xs text-[#8C8779]">&copy; 2026 Still Heart Psychology</p>
+        </div>
+
+        <!-- Right Column — Crisis Services -->
+        <div class="text-sm text-right text-[#595643] space-y-2">
+          <p class="text-xs leading-relaxed mb-3">
+            Still Heart Psychology is not a crisis service. For emergencies, please call <strong>000</strong>. For crisis support, please call:
+          </p>
+          <div class="space-y-2 text-xs">
+            <div>
+              <strong>Beyond Blue</strong>: <strong>1300 22 4636</strong> or <a href="https://www.beyondblue.org.au/get-support/get-immediate-support" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Lifeline</strong>: <strong>13 11 14</strong> or <a href="https://www.lifeline.org.au/crisis-chat/" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Suicide Call Back Service</strong>: <strong>1300 659 467</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal Links -->
+      <div class="border-t border-[#D4C9B8] pt-6">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs text-[#8C8779]">
+          <a href="/privacy">Privacy Policy</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/terms">Terms of Service</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/credits">Image Credits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent -->
+  <div id="cookie-consent" class="cookie-consent" style="display:none;">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex-1">
+          <p class="text-sm text-[#595643] leading-relaxed">
+            We use cookies to improve your experience and understand how our website is used. By continuing to use this site, you consent to our use of cookies. <a href="/privacy" class="text-[#A98786] hover:underline ml-1">Learn more</a>
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="cookie-decline" class="btn-decline">Decline</button>
+          <button id="cookie-accept" class="btn-accept">Accept</button>
+          <button id="cookie-close" class="btn-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared JS -->
+  <script src="/shared.js"></script>
+</body>
+</html>

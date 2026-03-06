@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGNM987H1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'analytics_storage': 'denied' });
+    gtag('config', 'G-CGNM987H1E');
+  </script>
+
+  <!-- Primary Meta -->
+  <title>Therapy Offerings | Still Heart Psychology | Online Psychologist Australia</title>
+  <meta name="description" content="Individual therapy, relationship support, and spiritual integration. AHPRA registered psychologist offering online therapy across Australia." />
+  <meta name="author" content="Cara Mueller" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Therapy Offerings | Still Heart Psychology" />
+  <meta property="og:description" content="Individual therapy, relationship support, and spiritual integration. AHPRA registered psychologist offering online therapy across Australia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stillheart.space/offerings" />
+  <meta property="og:image" content="https://stillheart.space/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Still Heart Online Psychology" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Therapy Offerings | Still Heart Psychology" />
+  <meta name="twitter:description" content="Individual therapy, relationship support, and spiritual integration. AHPRA registered psychologist offering online therapy across Australia." />
+  <meta name="twitter:image" content="https://stillheart.space/og-image.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="/fonts/Amalfi-Coast.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            amalfi: ['Amalfi', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            body: ['Nunito', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="min-h-screen bg-white font-body">
+
+  <!-- Announcement Banner -->
+  <div id="announcement-banner" class="announcement-banner" style="display:none;">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between gap-4">
+        <div class="flex-1 text-center">
+          <p class="text-sm md:text-base font-body">
+            <span class="font-medium">Currently accepting new clients for 2026</span>
+            <span class="hidden sm:inline"> &bull; Online sessions available</span>
+          </p>
+        </div>
+        <button id="banner-close" class="close-btn" aria-label="Close announcement">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav-fixed" style="top:0;">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-3">
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-2 md:gap-3 hover:opacity-80 transition-opacity group">
+          <img src="/stillheart-logo.png" alt="Still Heart logo" class="w-8 h-8 md:w-10 md:h-10 lg:w-11 lg:h-11 opacity-90 group-hover:opacity-100 transition-opacity" />
+          <span class="text-lg md:text-xl lg:text-2xl font-serif text-[#C6A45E]">Still Heart Psychology</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="desktop-nav hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="/" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">HOME</a>
+          <a href="/offerings" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] nav-link-active">OFFERINGS</a>
+          <div class="relative nav-about-group">
+            <button class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200 flex items-center gap-1">
+              ABOUT
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="nav-dropdown">
+              <a href="/about">Meet Me</a>
+              <a href="/approach">Approach</a>
+              <a href="/pricing">Pricing &amp; Policies</a>
+            </div>
+          </div>
+          <a href="/blog" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">WRITINGS</a>
+          <a href="/contact" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">CONTACT</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex flex-col py-6 px-6 space-y-2">
+          <a href="/" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">HOME</a>
+          <a href="/offerings" class="text-sm tracking-widest py-4 border-b border-gray-100 text-[#C6A45E] font-medium border-l-2 border-[#A98786] pl-4">OFFERINGS</a>
+          <div class="border-b border-gray-100">
+            <div class="text-xs tracking-widest text-gray-400 py-2 pl-4">ABOUT</div>
+            <a href="/about" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Meet Me</a>
+            <a href="/approach" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Approach</a>
+            <a href="/pricing" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Pricing &amp; Policies</a>
+          </div>
+          <a href="/blog" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">WRITINGS</a>
+          <a href="/contact" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">CONTACT</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-[75vh] sm:h-[85vh] md:h-screen relative flex items-center justify-center overflow-hidden">
+    <!-- Background image -->
+    <div class="absolute inset-0">
+      <img src="/offerings-hero.webp" alt="Therapy Offerings" class="absolute inset-0 w-full h-full object-cover" />
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-[#F5F1E8]/70 pointer-events-none"></div>
+    </div>
+
+    <!-- Hero content -->
+    <div class="relative z-10 text-center fade-in-on-load">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-amalfi text-[#A98786] leading-tight">Offerings</h1>
+    </div>
+  </section>
+
+  <!-- Individual Support Section -->
+  <section id="individual-support" class="py-20 md:py-28 bg-white fade-in-element">
+    <div class="container mx-auto px-6 md:px-10 max-w-6xl">
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[500px]">
+          <img src="/individual-therapy.webp" alt="Individual therapy session" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/20 pointer-events-none"></div>
+        </div>
+
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p class="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-2">Individual</p>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-6">Individual Support</h2>
+
+          <p>
+            One-to-one sessions for adults who are navigating <span class="font-semibold text-[#A98786]">anxiety</span>, <span class="font-semibold text-[#A98786]">depression</span>, <span class="font-semibold text-[#A98786]">trauma</span>, <span class="font-semibold text-[#A98786]">burnout</span>, <span class="font-semibold text-[#A98786]">grief</span>, or <span class="font-semibold text-[#A98786]">life transitions</span> — or who simply feel that something needs to shift but aren't sure where to begin.
+          </p>
+
+          <p>Sessions may support you to:</p>
+
+          <ul class="space-y-3 ml-1">
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Understand and ease patterns of anxiety, stress, or low mood</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Explore what lies beneath repeating emotional or relational patterns</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Process grief, loss, or significant life changes</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Reconnect with a sense of meaning, direction, or inner steadiness</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Develop a deeper, more honest relationship with yourself</span>
+            </li>
+          </ul>
+
+          <div class="pt-4">
+            <a href="/contact" class="btn-cta">Request a Session</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-width closing text -->
+      <div class="mt-16 max-w-4xl mx-auto text-center text-[#595643] text-[15px] md:text-base leading-relaxed fade-in-element">
+        <p>
+          The therapeutic approach draws from <em>psychodynamic</em>, <em>somatic</em>, and <em>contemplative</em> traditions — creating a space where you can slow down, feel what's present, and begin to relate to your experience with more clarity and care. This isn't about quick fixes. It's about building an honest, sustainable relationship with yourself.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spiritual Integration Section -->
+  <section id="spiritual-support" class="py-20 md:py-28 bg-white fade-in-element">
+    <div class="container mx-auto px-6 md:px-10 max-w-6xl">
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[500px]">
+          <img src="/white-lotus.webp" alt="Spiritual integration and contemplative practice" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/20 pointer-events-none"></div>
+        </div>
+
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p class="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-2">Contemplative</p>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-6">Spiritual Integration</h2>
+
+          <p>
+            For those engaged in <span class="font-semibold text-[#A98786]">contemplative</span> or <span class="font-semibold text-[#A98786]">spiritual practice</span> — meditation, prayer, devotion, inquiry — who are seeking psychological support that honours that dimension of experience.
+          </p>
+
+          <p>Sessions may support you to:</p>
+
+          <ul class="space-y-3 ml-1">
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Navigate difficult or destabilising experiences arising from practice</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Integrate insight and opening into daily life and relationships</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Work with spiritual bypassing or unresolved psychological material</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Honour both the psychological and the sacred without reducing one to the other</span>
+            </li>
+          </ul>
+
+          <div class="pt-4">
+            <a href="/contact" class="btn-cta">Request a Session</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-width closing text -->
+      <div class="mt-16 max-w-4xl mx-auto text-center text-[#595643] text-[15px] md:text-base leading-relaxed fade-in-element">
+        <p>
+          This work sits at the intersection of psychology and contemplative wisdom. It is for those who sense that healing and awakening are not separate — and who want a therapist who can hold both with sensitivity and depth.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- Relationship Support Section -->
+  <section id="relationship-support" class="py-20 md:py-28 bg-white fade-in-element">
+    <div class="container mx-auto px-6 md:px-10 max-w-6xl">
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+        <!-- Text (order-2 on mobile, order-1 on md+) -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed order-2 md:order-1">
+          <p class="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-2">Relational</p>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-6">Relationship Support</h2>
+
+          <p>
+            For <span class="font-semibold text-[#A98786]">individuals</span> and <span class="font-semibold text-[#A98786]">couples</span> who want to relate with more honesty, presence, and care — whether navigating conflict, disconnection, or a desire for deeper intimacy.
+          </p>
+
+          <p>Sessions may support you to:</p>
+
+          <ul class="space-y-3 ml-1">
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Understand repeating relational patterns and their origins</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Develop the capacity to stay present during conflict or emotional intensity</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Communicate needs and boundaries with clarity and kindness</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Rebuild trust, safety, and genuine connection</span>
+            </li>
+          </ul>
+
+          <div class="pt-4">
+            <a href="/contact" class="btn-cta">Request a Session</a>
+          </div>
+        </div>
+
+        <!-- Image (order-1 on mobile, order-2 on md+) -->
+        <div class="relative overflow-hidden h-[320px] md:h-[500px] order-1 md:order-2">
+          <img src="/couple.webp" alt="Relationship therapy and couples support" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/20 pointer-events-none"></div>
+        </div>
+      </div>
+
+      <!-- Full-width closing text -->
+      <div class="mt-16 max-w-4xl mx-auto text-center text-[#595643] text-[15px] md:text-base leading-relaxed fade-in-element">
+        <p>
+          Relationship work is not about learning techniques for better communication — it's about understanding the deeper dynamics at play and creating the conditions for real intimacy to emerge. Whether you come alone or with a partner, the focus is on honesty, vulnerability, and the willingness to meet each other fully.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- Additional Areas of Support -->
+  <section class="py-20 md:py-28 bg-[#FAF9F6] fade-in-element">
+    <div class="container mx-auto px-6 md:px-10 max-w-6xl text-center">
+      <p class="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-5">Additional Areas</p>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-6">Additional Areas of Support</h2>
+      <p class="text-[15px] md:text-base text-[#595643] leading-relaxed max-w-3xl mx-auto">
+        Beyond the core offerings above, I also work with individuals navigating specific life themes that call for a particular depth of attention.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mortality & Meaning Section -->
+  <section class="py-20 md:py-28 bg-white fade-in-element">
+    <div class="container mx-auto px-6 md:px-10 max-w-6xl">
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p class="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-2">Existential</p>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-6">Mortality &amp; Meaning</h2>
+
+          <p>
+            For those facing illness, ageing, end-of-life concerns, or existential questions about <span class="font-semibold text-[#A98786]">mortality</span>, <span class="font-semibold text-[#A98786]">purpose</span>, and <span class="font-semibold text-[#A98786]">what matters most</span>.
+          </p>
+
+          <p>
+            These sessions offer space to sit with the questions that arise when life's impermanence becomes real — not to resolve them, but to let them deepen you. Whether you are confronting a diagnosis, supporting someone who is dying, or simply feeling the weight of finite time, this work invites a quality of presence and honesty that is often hard to find elsewhere.
+          </p>
+
+          <div class="pt-4">
+            <a href="/contact" class="btn-cta">Request a Session</a>
+          </div>
+        </div>
+
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[500px]">
+          <img src="/mortality-image.webp" alt="Mortality and meaning support" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/20 pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="section-divider max-w-4xl mx-auto"></div>
+
+  <!-- Plant Medicine Integration Section -->
+  <section class="py-20 md:py-28 bg-white fade-in-element">
+    <div class="container mx-auto px-6 md:px-10 max-w-6xl">
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+        <!-- Image -->
+        <div class="relative overflow-hidden h-[320px] md:h-[500px]">
+          <img src="/medicine-integration.webp" alt="Plant medicine integration therapy" class="w-full h-full object-cover" loading="lazy" />
+          <div class="absolute inset-0 bg-[#FAF9F6]/20 pointer-events-none"></div>
+        </div>
+
+        <!-- Text -->
+        <div class="space-y-6 text-[#595643] text-[15px] md:text-base leading-relaxed">
+          <p class="text-[11px] md:text-xs tracking-[0.26em] uppercase text-[#A98786]/70 mb-2">Integration</p>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] leading-tight mb-6">Plant Medicine Integration</h2>
+
+          <p>
+            For individuals who have had experiences with <span class="font-semibold text-[#A98786]">plant medicines</span> or <span class="font-semibold text-[#A98786]">psychedelics</span> and are seeking support to make sense of, ground, and integrate what arose.
+          </p>
+
+          <p>
+            These sessions provide a non-judgemental, psychologically informed space to process what can sometimes be overwhelming, confusing, or deeply meaningful material. Whether your experience was recent or years ago, integration work supports you to bring the insights and openings into your everyday life in a way that is stable and embodied.
+          </p>
+
+          <div class="pt-4">
+            <a href="/contact" class="btn-cta">Request a Session</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing Quote Section -->
+  <section class="relative py-28 md:py-36 overflow-hidden fade-in-element">
+    <!-- Background image with ken-burns -->
+    <div class="absolute inset-0">
+      <img src="/feet-sand-h.webp" alt="Sand and feet" class="absolute inset-0 w-full h-full object-cover animate-ken-burns" />
+      <div class="absolute inset-0 bg-[#4A4738]/60 pointer-events-none"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 container mx-auto px-6 md:px-12 max-w-4xl text-center">
+      <blockquote class="text-xl md:text-2xl lg:text-3xl text-white leading-relaxed font-serif italic mb-10">
+        When the heart is ready, the next step becomes clear.
+      </blockquote>
+      <a href="/contact" class="btn-cta bg-[#F5F1E8] text-[#3b3529] hover:bg-white">Request a Session</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#F5F1E8]">
+    <div class="container mx-auto px-6 md:px-8 lg:px-12 max-w-7xl py-10 md:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-12 mb-8">
+        <!-- Left Column — Navigation -->
+        <div class="flex flex-col space-y-2 text-sm text-[#595643]">
+          <a href="/">Home</a>
+          <a href="/offerings">Offerings</a>
+          <a href="/about">About</a>
+          <a href="/approach">Approach</a>
+          <a href="/contact">Contact</a>
+        </div>
+
+        <!-- Centre Column — Logo & Info -->
+        <div class="flex flex-col items-center text-center space-y-3">
+          <img src="/stillheart-logo.png" alt="Still Heart Logo" class="h-12 w-auto" />
+          <p class="text-sm text-[#595643] uppercase tracking-wider">Still Heart | Online Psychology Services</p>
+          <p class="text-xs text-[#8C8779]">AHPRA Registration: PSY0002548169</p>
+          <p class="text-xs text-[#8C8779]">&copy; 2026 Still Heart Psychology</p>
+        </div>
+
+        <!-- Right Column — Crisis Services -->
+        <div class="text-sm text-right text-[#595643] space-y-2">
+          <p class="text-xs leading-relaxed mb-3">
+            Still Heart Psychology is not a crisis service. For emergencies, please call <strong>000</strong>. For crisis support, please call:
+          </p>
+          <div class="space-y-2 text-xs">
+            <div>
+              <strong>Beyond Blue</strong>: <strong>1300 22 4636</strong> or <a href="https://www.beyondblue.org.au/get-support/get-immediate-support" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Lifeline</strong>: <strong>13 11 14</strong> or <a href="https://www.lifeline.org.au/crisis-chat/" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Suicide Call Back Service</strong>: <strong>1300 659 467</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal Links -->
+      <div class="border-t border-[#D4C9B8] pt-6">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs text-[#8C8779]">
+          <a href="/privacy">Privacy Policy</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/terms">Terms of Service</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/credits">Image Credits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent -->
+  <div id="cookie-consent" class="cookie-consent" style="display:none;">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex-1">
+          <p class="text-sm text-[#595643] leading-relaxed">
+            We use cookies to improve your experience and understand how our website is used. By continuing to use this site, you consent to our use of cookies. <a href="/privacy" class="text-[#A98786] hover:underline ml-1">Learn more</a>
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="cookie-decline" class="btn-decline">Decline</button>
+          <button id="cookie-accept" class="btn-accept">Accept</button>
+          <button id="cookie-close" class="btn-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared JS -->
+  <script src="/shared.js"></script>
+</body>
+</html>

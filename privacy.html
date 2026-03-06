@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGNM987H1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'analytics_storage': 'denied' });
+    gtag('config', 'G-CGNM987H1E');
+  </script>
+
+  <!-- Primary Meta -->
+  <title>Privacy Policy | Still Heart Psychology</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="/fonts/Amalfi-Coast.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            amalfi: ['Amalfi', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            body: ['Nunito', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="min-h-screen bg-[#FAF9F6] font-body">
+
+  <!-- Announcement Banner -->
+  <div id="announcement-banner" class="announcement-banner" style="display:none;">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between gap-4">
+        <div class="flex-1 text-center">
+          <p class="text-sm md:text-base font-body">
+            <span class="font-medium">Currently accepting new clients for 2026</span>
+            <span class="hidden sm:inline"> &bull; Online sessions available</span>
+          </p>
+        </div>
+        <button id="banner-close" class="close-btn" aria-label="Close announcement">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav-fixed" style="top:0;">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-3">
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-2 md:gap-3 hover:opacity-80 transition-opacity group">
+          <img src="/stillheart-logo.png" alt="Still Heart logo" class="w-8 h-8 md:w-10 md:h-10 lg:w-11 lg:h-11 opacity-90 group-hover:opacity-100 transition-opacity" />
+          <span class="text-lg md:text-xl lg:text-2xl font-serif text-[#C6A45E]">Still Heart Psychology</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="desktop-nav hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="/" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">HOME</a>
+          <a href="/offerings" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">OFFERINGS</a>
+          <div class="relative nav-about-group">
+            <button class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200 flex items-center gap-1">
+              ABOUT
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="nav-dropdown">
+              <a href="/about">Meet Me</a>
+              <a href="/approach">Approach</a>
+              <a href="/pricing">Pricing &amp; Policies</a>
+            </div>
+          </div>
+          <a href="/blog" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">WRITINGS</a>
+          <a href="/contact" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">CONTACT</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex flex-col py-6 px-6 space-y-2">
+          <a href="/" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">HOME</a>
+          <a href="/offerings" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">OFFERINGS</a>
+          <div class="border-b border-gray-100">
+            <div class="text-xs tracking-widest text-gray-400 py-2 pl-4">ABOUT</div>
+            <a href="/about" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Meet Me</a>
+            <a href="/approach" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Approach</a>
+            <a href="/pricing" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Pricing &amp; Policies</a>
+          </div>
+          <a href="/blog" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">WRITINGS</a>
+          <a href="/contact" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">CONTACT</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Privacy Policy Content -->
+  <main class="container mx-auto max-w-4xl px-6 pt-32 pb-20">
+    <h1 class="text-3xl md:text-4xl font-serif text-[#595643] text-center mb-4">Privacy Policy</h1>
+    <p class="text-sm text-[#8C8779] text-center mb-12">Last Updated: January 30, 2026</p>
+
+    <div class="space-y-10 text-[#595643] text-[15px] md:text-base leading-relaxed">
+
+      <!-- Overview -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Overview</h2>
+        <p class="mb-4">
+          Still Heart Psychology ("we," "us," or "our") is committed to protecting the privacy and confidentiality of your personal information. This Privacy Policy explains how we collect, use, store, and protect your information when you use our website and services.
+        </p>
+        <p class="mb-4">
+          Still Heart Psychology is operated by Cara Mueller, a registered psychologist with AHPRA (Registration Number: PSY0001957377). ABN: 11284100501.
+        </p>
+        <p>
+          By using our website or engaging our services, you consent to the practices described in this policy. If you have any questions, please contact us at <a href="mailto:cara@stillheart.space" class="text-[#A98786] hover:underline">cara@stillheart.space</a>.
+        </p>
+      </section>
+
+      <!-- Information We Collect -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Information We Collect</h2>
+
+        <h3 class="text-lg font-serif text-[#A98786] mb-3">Personal Information</h3>
+        <p class="mb-3">When you contact us or use our services, we may collect:</p>
+        <ul class="list-disc pl-6 space-y-2 mb-6">
+          <li>Your name, email address, and phone number</li>
+          <li>Information you provide in enquiry forms</li>
+          <li>Clinical notes and records related to your therapy sessions</li>
+          <li>Payment and billing information</li>
+          <li>Medicare and referral details (where applicable)</li>
+        </ul>
+
+        <h3 class="text-lg font-serif text-[#A98786] mb-3">Website Usage Information</h3>
+        <p class="mb-3">We may automatically collect:</p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Browser type and version</li>
+          <li>Pages visited and time spent on our website</li>
+          <li>Referring website or source</li>
+          <li>General location data (country/region level)</li>
+          <li>Device type and operating system</li>
+        </ul>
+      </section>
+
+      <!-- How We Use Your Information -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">How We Use Your Information</h2>
+        <p class="mb-3">We use your information to:</p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Respond to your enquiries and schedule appointments</li>
+          <li>Provide psychological services and maintain clinical records</li>
+          <li>Process payments and issue invoices</li>
+          <li>Comply with legal and professional obligations</li>
+          <li>Improve our website and services</li>
+          <li>Send relevant communications about your care (with your consent)</li>
+        </ul>
+      </section>
+
+      <!-- Confidentiality and Clinical Records -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Confidentiality and Clinical Records</h2>
+        <p class="mb-4">
+          As a registered psychologist, I am bound by the Australian Psychological Society (APS) Code of Ethics and AHPRA regulations regarding confidentiality. Your clinical information is treated with the highest level of care and confidentiality.
+        </p>
+        <p class="mb-3">Clinical records are kept in accordance with Australian privacy legislation and professional standards. Information may only be disclosed:</p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>With your informed consent</li>
+          <li>When required by law (e.g., mandatory reporting obligations)</li>
+          <li>When there is a serious and imminent threat to your life or the life of another person</li>
+          <li>For the purpose of Medicare claims (with your consent)</li>
+        </ul>
+      </section>
+
+      <!-- Data Storage and Security -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Data Storage and Security</h2>
+        <p class="mb-3">We take reasonable steps to protect your personal information from misuse, interference, loss, and unauthorised access. Security measures include:</p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Encrypted storage of clinical records</li>
+          <li>Secure, HIPAA-compliant telehealth platform</li>
+          <li>Password-protected systems and devices</li>
+          <li>Regular review of security practices</li>
+        </ul>
+      </section>
+
+      <!-- Third-Party Services -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Third-Party Services</h2>
+        <p class="mb-4">We use the following third-party services in the operation of our practice:</p>
+
+        <h3 class="text-lg font-serif text-[#A98786] mb-3">Coviu</h3>
+        <p class="mb-4">Our telehealth sessions are conducted via Coviu, an Australian-based, HIPAA-compliant video platform designed for healthcare. Your session data is encrypted and stored securely.</p>
+
+        <h3 class="text-lg font-serif text-[#A98786] mb-3">Stripe</h3>
+        <p class="mb-4">We use Stripe to process payments. Stripe is PCI-DSS compliant and your payment information is handled securely. We do not store your full credit card details.</p>
+
+        <h3 class="text-lg font-serif text-[#A98786] mb-3">Google Analytics</h3>
+        <p class="mb-4">We use Google Analytics to understand how visitors interact with our website. This data is anonymised and does not identify you personally. You can opt out of Google Analytics by using browser extensions or adjusting your cookie preferences.</p>
+
+        <h3 class="text-lg font-serif text-[#A98786] mb-3">Email</h3>
+        <p>We use email for appointment scheduling and general communication. Please be aware that standard email is not always fully encrypted. For sensitive information, we recommend discussing it during your session.</p>
+      </section>
+
+      <!-- Your Rights -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Your Rights</h2>
+        <p class="mb-3">Under the Australian Privacy Act 1988 and applicable privacy legislation, you have the right to:</p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Access the personal information we hold about you</li>
+          <li>Request correction of inaccurate or incomplete information</li>
+          <li>Request deletion of your personal information (subject to legal and professional retention requirements)</li>
+          <li>Withdraw consent for marketing communications</li>
+          <li>Lodge a complaint with the Office of the Australian Information Commissioner (OAIC) if you believe your privacy has been breached</li>
+        </ul>
+      </section>
+
+      <!-- Cookies and Tracking -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Cookies and Tracking</h2>
+        <p class="mb-4">
+          Our website uses cookies to improve your browsing experience and analyse website traffic. Cookies are small text files stored on your device. We use:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 mb-4">
+          <li><strong>Essential cookies</strong>: Required for the website to function properly</li>
+          <li><strong>Analytics cookies</strong>: Help us understand how visitors use our website (via Google Analytics)</li>
+        </ul>
+        <p>
+          You can manage your cookie preferences through your browser settings or by using the cookie consent banner on our website. Declining analytics cookies will not affect your ability to use our website.
+        </p>
+      </section>
+
+      <!-- Updates to This Policy -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Updates to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. We encourage you to review this policy periodically. Continued use of our website or services after any changes constitutes acceptance of the updated policy.
+        </p>
+      </section>
+
+      <!-- Contact -->
+      <section>
+        <h2 class="text-xl md:text-2xl font-serif text-[#595643] mb-4">Contact</h2>
+        <p class="mb-3">If you have any questions about this Privacy Policy or wish to exercise your privacy rights, please contact us:</p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Email</strong>: <a href="mailto:cara@stillheart.space" class="text-[#A98786] hover:underline">cara@stillheart.space</a></li>
+          <li><strong>Website</strong>: <a href="/contact" class="text-[#A98786] hover:underline">stillheart.space/contact</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#F5F1E8]">
+    <div class="container mx-auto px-6 md:px-8 lg:px-12 max-w-7xl py-10 md:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-12 mb-8">
+        <!-- Left Column — Navigation -->
+        <div class="flex flex-col space-y-2 text-sm text-[#595643]">
+          <a href="/">Home</a>
+          <a href="/offerings">Offerings</a>
+          <a href="/about">About</a>
+          <a href="/approach">Approach</a>
+          <a href="/contact">Contact</a>
+        </div>
+
+        <!-- Centre Column — Logo & Info -->
+        <div class="flex flex-col items-center text-center space-y-3">
+          <img src="/stillheart-logo.png" alt="Still Heart Logo" class="h-12 w-auto" />
+          <p class="text-sm text-[#595643] uppercase tracking-wider">Still Heart | Online Psychology Services</p>
+          <p class="text-xs text-[#8C8779]">AHPRA Registration: PSY0002548169</p>
+          <p class="text-xs text-[#8C8779]">&copy; 2026 Still Heart Psychology</p>
+        </div>
+
+        <!-- Right Column — Crisis Services -->
+        <div class="text-sm text-right text-[#595643] space-y-2">
+          <p class="text-xs leading-relaxed mb-3">
+            Still Heart Psychology is not a crisis service. For emergencies, please call <strong>000</strong>. For crisis support, please call:
+          </p>
+          <div class="space-y-2 text-xs">
+            <div>
+              <strong>Beyond Blue</strong>: <strong>1300 22 4636</strong> or <a href="https://www.beyondblue.org.au/get-support/get-immediate-support" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Lifeline</strong>: <strong>13 11 14</strong> or <a href="https://www.lifeline.org.au/crisis-chat/" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Suicide Call Back Service</strong>: <strong>1300 659 467</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal Links -->
+      <div class="border-t border-[#D4C9B8] pt-6">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs text-[#8C8779]">
+          <a href="/privacy">Privacy Policy</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/terms">Terms of Service</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/credits">Image Credits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent -->
+  <div id="cookie-consent" class="cookie-consent" style="display:none;">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex-1">
+          <p class="text-sm text-[#595643] leading-relaxed">
+            We use cookies to improve your experience and understand how our website is used. By continuing to use this site, you consent to our use of cookies. <a href="/privacy" class="text-[#A98786] hover:underline ml-1">Learn more</a>
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="cookie-decline" class="btn-decline">Decline</button>
+          <button id="cookie-accept" class="btn-accept">Accept</button>
+          <button id="cookie-close" class="btn-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared JS -->
+  <script src="/shared.js"></script>
+</body>
+</html>

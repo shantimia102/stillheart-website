@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGNM987H1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'analytics_storage': 'denied' });
+    gtag('config', 'G-CGNM987H1E');
+  </script>
+
+  <!-- Primary Meta -->
+  <title>About Cara Mueller | AHPRA Registered Psychologist | Online Therapy Australia</title>
+  <meta name="description" content="Meet Cara Mueller, Australian (AHPRA) registered psychologist with experience offering online therapy sessions integrating psychology, mindfulness, Advaita Vedanta, and conscious living practices." />
+  <meta name="author" content="Cara Mueller" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Cara Mueller | AHPRA Registered Psychologist" />
+  <meta property="og:description" content="Meet Cara Mueller, Australian (AHPRA) registered psychologist with experience offering online therapy sessions integrating psychology, mindfulness, Advaita Vedanta, and conscious living practices." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://stillheart.space/about" />
+  <meta property="og:image" content="https://stillheart.space/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Cara Mueller - Still Heart Psychology" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Cara Mueller | AHPRA Registered Psychologist" />
+  <meta name="twitter:description" content="Meet Cara Mueller, Australian (AHPRA) registered psychologist with experience offering online therapy sessions integrating psychology, mindfulness, Advaita Vedanta, and conscious living practices." />
+  <meta name="twitter:image" content="https://stillheart.space/og-image.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Cara Mueller",
+    "jobTitle": "Psychologist",
+    "description": "AHPRA registered psychologist offering online therapy sessions integrating psychology, mindfulness, Advaita Vedanta, and conscious living practices.",
+    "url": "https://stillheart.space/about",
+    "image": "https://stillheart.space/Cara-bio.png",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Still Heart Psychology",
+      "url": "https://stillheart.space"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Professional Registration",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "AHPRA"
+      }
+    },
+    "knowsAbout": ["Psychology", "Mindfulness", "Advaita Vedanta", "CBT", "CFT", "Schema Therapy", "EMDR", "Imagery Rescripting"]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="/fonts/Amalfi-Coast.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            amalfi: ['Amalfi', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            body: ['Nunito', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="min-h-screen bg-white font-body">
+
+  <!-- Announcement Banner -->
+  <div id="announcement-banner" class="announcement-banner" style="display:none;">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between gap-4">
+        <div class="flex-1 text-center">
+          <p class="text-sm md:text-base font-body">
+            <span class="font-medium">Currently accepting new clients for 2026</span>
+            <span class="hidden sm:inline"> &bull; Online sessions available</span>
+          </p>
+        </div>
+        <button id="banner-close" class="close-btn" aria-label="Close announcement">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav-fixed" style="top:0;">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-3">
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-2 md:gap-3 hover:opacity-80 transition-opacity group">
+          <img src="/stillheart-logo.png" alt="Still Heart logo" class="w-8 h-8 md:w-10 md:h-10 lg:w-11 lg:h-11 opacity-90 group-hover:opacity-100 transition-opacity" />
+          <span class="text-lg md:text-xl lg:text-2xl font-serif text-[#C6A45E]">Still Heart Psychology</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="desktop-nav hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="/" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">HOME</a>
+          <a href="/offerings" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">OFFERINGS</a>
+          <div class="relative nav-about-group">
+            <button class="text-xs lg:text-sm tracking-widest text-[#C6A45E] nav-link-active flex items-center gap-1">
+              ABOUT
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="nav-dropdown">
+              <a href="/about" class="active">Meet Me</a>
+              <a href="/approach">Approach</a>
+              <a href="/pricing">Pricing &amp; Policies</a>
+            </div>
+          </div>
+          <a href="/blog" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">WRITINGS</a>
+          <a href="/contact" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">CONTACT</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex flex-col py-6 px-6 space-y-2">
+          <a href="/" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">HOME</a>
+          <a href="/offerings" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">OFFERINGS</a>
+          <div class="border-b border-gray-100">
+            <div class="text-xs tracking-widest text-gray-400 py-2 pl-4">ABOUT</div>
+            <a href="/about" class="text-sm tracking-wide py-3 block text-[#C6A45E] font-medium border-l-2 border-[#A98786] pl-6">Meet Me</a>
+            <a href="/approach" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Approach</a>
+            <a href="/pricing" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Pricing &amp; Policies</a>
+          </div>
+          <a href="/blog" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">WRITINGS</a>
+          <a href="/contact" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">CONTACT</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-[75vh] sm:h-[85vh] md:h-screen relative flex items-center justify-center overflow-hidden">
+    <!-- Background image -->
+    <div class="absolute inset-0">
+      <img src="/donkeys.webp" alt="Peaceful landscape" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-[#F5F1E8]/80 pointer-events-none"></div>
+    </div>
+
+    <!-- Hero content -->
+    <div class="relative z-10 text-center px-6 fade-in-on-load">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-amalfi text-[#A98786] leading-tight">
+        Pleased to meet you
+      </h1>
+    </div>
+  </section>
+
+  <!-- Bio Section -->
+  <section class="py-20 md:py-28 bg-[#FAF9F6] fade-in-section">
+    <div class="container mx-auto px-6 md:px-12 lg:px-20 max-w-5xl">
+
+      <!-- Name & Subtitle -->
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-amalfi text-[#A98786] mb-3">Cara Mueller</h2>
+        <p class="text-xs md:text-sm tracking-[0.26em] uppercase text-[#595643]/70">PSYCHOLOGIST</p>
+      </div>
+
+      <!-- Intro Paragraph -->
+      <p class="text-[15px] md:text-base leading-relaxed text-[#595643] mb-12 max-w-3xl mx-auto text-center">
+        I am an Australian (AHPRA) registered psychologist offering online therapy sessions for adults navigating life's challenges. My work integrates evidence-based psychology with mindfulness, contemplative wisdom drawn from Advaita Vedanta, and conscious living practices.
+      </p>
+
+      <!-- Grid: Image + Bullet Points -->
+      <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start mb-12">
+        <!-- Image -->
+        <div class="relative overflow-hidden">
+          <img src="/Cara-bio.png" alt="Cara Mueller, Psychologist" class="w-full object-cover sepia-[.2]" style="filter: sepia(0.2);" loading="lazy" />
+        </div>
+
+        <!-- Bullet Points -->
+        <div class="space-y-5 text-[15px] md:text-base leading-relaxed text-[#595643]">
+          <ul class="space-y-4 ml-1">
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Registered Psychologist with the Psychology Board of Australia (AHPRA)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Postgraduate training in clinical and counselling psychology</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Experience across community mental health, private practice, and hospital settings</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Trained in CBT, Schema Therapy, Compassion-Focused Therapy, EMDR, and Imagery Rescripting</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Long-standing personal practice in mindfulness, meditation, and Advaita Vedanta</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#A98786]/60 mt-1.5 text-xs">&#9679;</span>
+              <span>Passionate about bridging clinical psychology with contemplative and spiritual wisdom</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Closing Paragraphs -->
+      <div class="max-w-3xl mx-auto space-y-6 text-[15px] md:text-base leading-relaxed text-[#595643]">
+        <p>
+          My approach is grounded in the understanding that lasting change happens not through force or fixing, but through <span class="font-semibold text-[#A98786]">genuine presence</span>, <span class="font-semibold text-[#A98786]">compassion</span>, and <span class="font-semibold text-[#A98786]">honest self-inquiry</span>. I draw from evidence-based modalities while honouring the deeper dimension of human experience that often goes unaddressed in conventional therapy.
+        </p>
+        <p>
+          I believe therapy works best when there is warmth, honesty, and a shared willingness to look at things clearly. Whether you are managing anxiety, processing trauma, working through relationship patterns, or exploring questions of meaning and purpose, I aim to provide a space where you can slow down, reconnect with yourself, and discover what wants to emerge.
+        </p>
+        <p>
+          Beyond the clinical room, I live simply and close to nature. I am drawn to silence, slow mornings, and time with animals. These values shape my practice and my way of being with clients.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accordion Section -->
+  <section class="py-10 md:py-16 bg-[#FAF9F6]">
+    <div class="container mx-auto px-6 max-w-3xl">
+
+      <!-- Areas of Support Accordion -->
+      <div class="mb-8">
+        <button class="accordion-toggle w-full flex items-center justify-between py-4 border-b border-[#D4C9B8] text-left" aria-expanded="false">
+          <span class="text-lg md:text-xl font-serif text-[#595643]">Areas of Support</span>
+          <span class="accordion-icon text-[#A98786] text-2xl font-light leading-none select-none transition-transform duration-300">+</span>
+        </button>
+        <ul class="accordion-content overflow-hidden transition-all duration-500 ease-in-out" style="max-height: 0;">
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Anxiety, worry &amp; panic</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Low mood &amp; depression</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Post-traumatic stress</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Relationship difficulties</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Life transitions</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Habits, compulsions &amp; addiction</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Perfectionism &amp; self-criticism</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Emotion regulation</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Family &amp; intergenerational patterns</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Meaning, purpose &amp; existential questions</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643]">Integrating mindful awareness</li>
+        </ul>
+      </div>
+
+      <!-- Modalities Accordion -->
+      <div class="mb-8">
+        <button class="accordion-toggle w-full flex items-center justify-between py-4 border-b border-[#D4C9B8] text-left" aria-expanded="false">
+          <span class="text-lg md:text-xl font-serif text-[#595643]">Modalities</span>
+          <span class="accordion-icon text-[#A98786] text-2xl font-light leading-none select-none transition-transform duration-300">+</span>
+        </button>
+        <ul class="accordion-content overflow-hidden transition-all duration-500 ease-in-out" style="max-height: 0;">
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Cognitive Behavioural Therapy (CBT)</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Compassion-Focused Therapy (CFT)</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Schema Therapy</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Imagery Rescripting</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643] border-b border-[#F0EDE6]">Mindfulness, breathwork &amp; guided imagery</li>
+          <li class="py-2.5 pl-4 text-[15px] text-[#595643]">EMDR</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pull Quote with Video Background -->
+  <section class="relative py-24 md:py-32 overflow-hidden fade-in-section">
+    <!-- Video Background -->
+    <video class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline>
+      <source src="/lotus-vid.mp4" type="video/mp4" />
+    </video>
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-[#F5F1E8]/75 pointer-events-none"></div>
+
+    <!-- Quote Content -->
+    <div class="relative z-10 container mx-auto px-6 md:px-12 max-w-4xl text-center">
+      <div class="mx-auto max-w-3xl">
+        <blockquote class="text-xl md:text-2xl lg:text-3xl text-[#595643] leading-relaxed font-serif italic">
+          Within the quiet of your own heart, you can find rest, clarity, and a gentle strength to meet whatever comes.
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#F5F1E8]">
+    <div class="container mx-auto px-6 md:px-8 lg:px-12 max-w-7xl py-10 md:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-12 mb-8">
+        <!-- Left Column — Navigation -->
+        <div class="flex flex-col space-y-2 text-sm text-[#595643]">
+          <a href="/">Home</a>
+          <a href="/offerings">Offerings</a>
+          <a href="/about">About</a>
+          <a href="/approach">Approach</a>
+          <a href="/contact">Contact</a>
+        </div>
+
+        <!-- Centre Column — Logo & Info -->
+        <div class="flex flex-col items-center text-center space-y-3">
+          <img src="/stillheart-logo.png" alt="Still Heart Logo" class="h-12 w-auto" />
+          <p class="text-sm text-[#595643] uppercase tracking-wider">Still Heart | Online Psychology Services</p>
+          <p class="text-xs text-[#8C8779]">AHPRA Registration: PSY0002548169</p>
+          <p class="text-xs text-[#8C8779]">&copy; 2026 Still Heart Psychology</p>
+        </div>
+
+        <!-- Right Column — Crisis Services -->
+        <div class="text-sm text-right text-[#595643] space-y-2">
+          <p class="text-xs leading-relaxed mb-3">
+            Still Heart Psychology is not a crisis service. For emergencies, please call <strong>000</strong>. For crisis support, please call:
+          </p>
+          <div class="space-y-2 text-xs">
+            <div>
+              <strong>Beyond Blue</strong>: <strong>1300 22 4636</strong> or <a href="https://www.beyondblue.org.au/get-support/get-immediate-support" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Lifeline</strong>: <strong>13 11 14</strong> or <a href="https://www.lifeline.org.au/crisis-chat/" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a>
+            </div>
+            <div>
+              <strong>Suicide Call Back Service</strong>: <strong>1300 659 467</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal Links -->
+      <div class="border-t border-[#D4C9B8] pt-6">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs text-[#8C8779]">
+          <a href="/privacy">Privacy Policy</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/terms">Terms of Service</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/credits">Image Credits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent -->
+  <div id="cookie-consent" class="cookie-consent" style="display:none;">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex-1">
+          <p class="text-sm text-[#595643] leading-relaxed">
+            We use cookies to improve your experience and understand how our website is used. By continuing to use this site, you consent to our use of cookies. <a href="/privacy" class="text-[#A98786] hover:underline ml-1">Learn more</a>
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="cookie-decline" class="btn-decline">Decline</button>
+          <button id="cookie-accept" class="btn-accept">Accept</button>
+          <button id="cookie-close" class="btn-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accordion JS -->
+  <script>
+    document.querySelectorAll('.accordion-toggle').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var content = this.nextElementSibling;
+        var icon = this.querySelector('.accordion-icon');
+        var isOpen = content.classList.contains('accordion-open');
+
+        if (isOpen) {
+          content.style.maxHeight = '0';
+          content.classList.remove('accordion-open');
+          icon.textContent = '+';
+          this.setAttribute('aria-expanded', 'false');
+        } else {
+          content.style.maxHeight = content.scrollHeight + 'px';
+          content.classList.add('accordion-open');
+          icon.textContent = '\u2013';
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  </script>
+
+  <!-- Shared JS -->
+  <script src="/shared.js"></script>
+</body>
+</html>

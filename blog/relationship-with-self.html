@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGNM987H1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'analytics_storage': 'denied' });
+    gtag('config', 'G-CGNM987H1E');
+  </script>
+
+  <!-- Primary Meta -->
+  <title>The Relationship That Changes Everything: How You Meet Yourself | Still Heart Psychology</title>
+  <meta name="description" content="The most important relationship you will ever have is the one you have with yourself. Exploring why that inner relationship matters and how presence can change everything." />
+  <meta name="author" content="Cara Mueller" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Relationship That Changes Everything | Still Heart Psychology" />
+  <meta property="og:description" content="The most important relationship you will ever have is the one you have with yourself." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://stillheart.space/blog/relationship-with-self" />
+  <meta property="og:image" content="https://stillheart.space/writings/journey-home.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Relationship With Yourself" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Relationship That Changes Everything" />
+  <meta name="twitter:description" content="How you meet yourself changes everything." />
+  <meta name="twitter:image" content="https://stillheart.space/writings/journey-home.webp" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="/fonts/Amalfi-Coast.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            amalfi: ['Amalfi', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            body: ['Nunito', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="min-h-screen bg-[#FAF8F4] font-body">
+
+  <!-- Announcement Banner -->
+  <div id="announcement-banner" class="announcement-banner" style="display:none;">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between gap-4">
+        <div class="flex-1 text-center">
+          <p class="text-sm md:text-base font-body">
+            <span class="font-medium">Currently accepting new clients for 2026</span>
+            <span class="hidden sm:inline"> &bull; Online sessions available</span>
+          </p>
+        </div>
+        <button id="banner-close" class="close-btn" aria-label="Close announcement">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav-fixed" style="top:0;">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-3">
+      <div class="flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 md:gap-3 hover:opacity-80 transition-opacity group">
+          <img src="/stillheart-logo.png" alt="Still Heart logo" class="w-8 h-8 md:w-10 md:h-10 lg:w-11 lg:h-11 opacity-90 group-hover:opacity-100 transition-opacity" />
+          <span class="text-lg md:text-xl lg:text-2xl font-serif text-[#C6A45E]">Still Heart Psychology</span>
+        </a>
+        <div class="desktop-nav hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="/" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">HOME</a>
+          <a href="/offerings" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">OFFERINGS</a>
+          <div class="relative nav-about-group">
+            <button class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200 flex items-center gap-1">
+              ABOUT
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="nav-dropdown">
+              <a href="/about">Meet Me</a>
+              <a href="/approach">Approach</a>
+              <a href="/pricing">Pricing &amp; Policies</a>
+            </div>
+          </div>
+          <a href="/blog" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] nav-link-active">WRITINGS</a>
+          <a href="/contact" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">CONTACT</a>
+        </div>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex flex-col py-6 px-6 space-y-2">
+          <a href="/" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">HOME</a>
+          <a href="/offerings" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">OFFERINGS</a>
+          <div class="border-b border-gray-100">
+            <div class="text-xs tracking-widest text-gray-400 py-2 pl-4">ABOUT</div>
+            <a href="/about" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Meet Me</a>
+            <a href="/approach" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Approach</a>
+            <a href="/pricing" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Pricing &amp; Policies</a>
+          </div>
+          <a href="/blog" class="text-sm tracking-widest py-4 border-b border-gray-100 text-[#C6A45E] font-medium border-l-2 border-[#A98786] pl-4">WRITINGS</a>
+          <a href="/contact" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">CONTACT</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="h-[50vh] md:h-[60vh] relative flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="/writings/journey-home.webp" alt="The Relationship With Yourself" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-[#FAF8F4]/30 pointer-events-none"></div>
+    </div>
+    <div class="relative z-10 text-center px-6 hero-fade-in">
+      <h1 class="text-2xl md:text-3xl lg:text-4xl font-serif text-[#595643] mb-4 leading-[1.2] max-w-3xl mx-auto">The Relationship That Changes Everything: How You Meet Yourself</h1>
+    </div>
+  </section>
+
+  <!-- Article Content -->
+  <article class="container mx-auto max-w-3xl px-6 pt-16 pb-20 fade-in-section">
+    <div class="space-y-8 text-[#595643] text-[15px] md:text-base leading-relaxed">
+
+      <p>
+        We spend a great deal of time thinking about our relationships with others &mdash; how to improve them, how to heal them, how to let go of the ones that hurt. But there is one relationship that underpins all of them, and it is often the most neglected: the relationship you have with yourself.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">The Inner Relationship</h2>
+
+      <p>
+        How do you meet yourself in moments of struggle? With patience, or with criticism? With curiosity, or with judgement? With care, or with dismissal?
+      </p>
+
+      <p>
+        For many of us, the inner voice is not kind. It is the voice of an old taskmaster, a harsh critic, or an anxious protector who believes that if you are hard enough on yourself, you might avoid pain. But this strategy, while understandable, often deepens the very suffering it tries to prevent.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">Where It Begins</h2>
+
+      <p>
+        The way you relate to yourself was shaped long before you had any say in it. It was formed in your earliest relationships &mdash; in how your feelings were met, whether your needs were welcome, and what you learned about your own worthiness of care.
+      </p>
+
+      <p>
+        If your emotions were dismissed, you may have learned to dismiss them too. If love felt conditional, you may have learned to earn your own approval through performance. If closeness felt unsafe, you may keep yourself at a distance even from your own inner world.
+      </p>
+
+      <p>
+        These patterns are not character flaws. They are adaptations. And they can be gently, gradually, reworked.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">What Changes When You Show Up Differently</h2>
+
+      <p>
+        When you begin to meet yourself with presence rather than pressure, something shifts. Not all at once &mdash; but slowly, meaningfully. You may notice:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-3">
+        <li>You become less reactive, because you are no longer fighting yourself internally</li>
+        <li>You can set boundaries without guilt, because your own needs feel legitimate</li>
+        <li>You can tolerate uncertainty, because you trust yourself to navigate it</li>
+        <li>You can receive love more fully, because you are no longer bracing for its withdrawal</li>
+        <li>You feel less alone, even when you are by yourself</li>
+      </ul>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">Presence, Not Perfection</h2>
+
+      <p>
+        This is not about becoming endlessly positive or never struggling again. It is about learning to <em>be with</em> yourself through struggle, rather than abandoning yourself in it.
+      </p>
+
+      <p>
+        It is about asking: <em>Can I stay here with myself right now?</em> Not to fix. Not to solve. Just to be present.
+      </p>
+
+      <p>
+        This is the foundation of all therapeutic work. Because until you can be with yourself, it is very difficult to truly be with anyone else.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">A Gentle Beginning</h2>
+
+      <p>
+        If this feels unfamiliar, that is okay. You are not behind. You are simply at the beginning of a different kind of journey &mdash; one that moves inward.
+      </p>
+
+      <p>
+        And the good news is: you don&rsquo;t have to do it alone. A safe therapeutic relationship can become the bridge &mdash; a place where you are met with the kind of care you are learning to offer yourself.
+      </p>
+
+      <div class="h-px bg-gradient-to-r from-transparent via-[#A98786]/20 to-transparent my-10"></div>
+
+      <p class="text-center italic text-[#8C8779]">
+        The most important relationship you will ever have is the one you have with yourself. And it is never too late to begin.
+      </p>
+
+    </div>
+
+    <!-- Back to Blog -->
+    <div class="mt-16 text-center">
+      <a href="/blog" class="inline-flex items-center text-[#A98786] text-sm uppercase tracking-[0.16em] hover:text-[#8C8779] transition-colors duration-300 font-medium">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        Back to Writings
+      </a>
+    </div>
+  </article>
+
+  <!-- Footer -->
+  <footer class="bg-[#F5F1E8]">
+    <div class="container mx-auto px-6 md:px-8 lg:px-12 max-w-7xl py-10 md:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-12 mb-8">
+        <div class="flex flex-col space-y-2 text-sm text-[#595643]">
+          <a href="/">Home</a>
+          <a href="/offerings">Offerings</a>
+          <a href="/about">About</a>
+          <a href="/approach">Approach</a>
+          <a href="/contact">Contact</a>
+        </div>
+        <div class="flex flex-col items-center text-center space-y-3">
+          <img src="/stillheart-logo.png" alt="Still Heart Logo" class="h-12 w-auto" />
+          <p class="text-sm text-[#595643] uppercase tracking-wider">Still Heart | Online Psychology Services</p>
+          <p class="text-xs text-[#8C8779]">AHPRA Registration: PSY0002548169</p>
+          <p class="text-xs text-[#8C8779]">&copy; 2026 Still Heart Psychology</p>
+        </div>
+        <div class="text-sm text-right text-[#595643] space-y-2">
+          <p class="text-xs leading-relaxed mb-3">
+            Still Heart Psychology is not a crisis service. For emergencies, please call <strong>000</strong>. For crisis support, please call:
+          </p>
+          <div class="space-y-2 text-xs">
+            <div><strong>Beyond Blue</strong>: <strong>1300 22 4636</strong> or <a href="https://www.beyondblue.org.au/get-support/get-immediate-support" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a></div>
+            <div><strong>Lifeline</strong>: <strong>13 11 14</strong> or <a href="https://www.lifeline.org.au/crisis-chat/" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a></div>
+            <div><strong>Suicide Call Back Service</strong>: <strong>1300 659 467</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-[#D4C9B8] pt-6">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs text-[#8C8779]">
+          <a href="/privacy">Privacy Policy</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/terms">Terms of Service</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/credits">Image Credits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent -->
+  <div id="cookie-consent" class="cookie-consent" style="display:none;">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex-1">
+          <p class="text-sm text-[#595643] leading-relaxed">
+            We use cookies to improve your experience and understand how our website is used. By continuing to use this site, you consent to our use of cookies. <a href="/privacy" class="text-[#A98786] hover:underline ml-1">Learn more</a>
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="cookie-decline" class="btn-decline">Decline</button>
+          <button id="cookie-accept" class="btn-accept">Accept</button>
+          <button id="cookie-close" class="btn-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/shared.js"></script>
+</body>
+</html>

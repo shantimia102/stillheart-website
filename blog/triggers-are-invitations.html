@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGNM987H1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('consent', 'default', { 'analytics_storage': 'denied' });
+    gtag('config', 'G-CGNM987H1E');
+  </script>
+
+  <!-- Primary Meta -->
+  <title>Triggers Are Invitations, Not Proof You're Broken | Still Heart Psychology</title>
+  <meta name="description" content="What if your triggers were not signs that something is wrong with you, but signals from tender, unhealed places inside? A trauma-informed view of reactivity." />
+  <meta name="author" content="Cara Mueller" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Triggers Are Invitations, Not Proof You're Broken | Still Heart Psychology" />
+  <meta property="og:description" content="What if your triggers were not signs that something is wrong with you, but signals from tender, unhealed places inside?" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://stillheart.space/blog/triggers-are-invitations" />
+  <meta property="og:image" content="https://stillheart.space/writings/trigger.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Triggers Are Invitations" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Triggers Are Invitations, Not Proof You're Broken" />
+  <meta name="twitter:description" content="A trauma-informed view of reactivity and a gentler way to understand what your nervous system is trying to tell you." />
+  <meta name="twitter:image" content="https://stillheart.space/writings/trigger.webp" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload" href="/fonts/Amalfi-Coast.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            amalfi: ['Amalfi', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            body: ['Nunito', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Shared Styles -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="min-h-screen bg-[#FAF8F4] font-body">
+
+  <!-- Announcement Banner -->
+  <div id="announcement-banner" class="announcement-banner" style="display:none;">
+    <div class="container mx-auto px-6 py-3">
+      <div class="flex items-center justify-between gap-4">
+        <div class="flex-1 text-center">
+          <p class="text-sm md:text-base font-body">
+            <span class="font-medium">Currently accepting new clients for 2026</span>
+            <span class="hidden sm:inline"> &bull; Online sessions available</span>
+          </p>
+        </div>
+        <button id="banner-close" class="close-btn" aria-label="Close announcement">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="main-nav" class="nav-fixed" style="top:0;">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-3">
+      <div class="flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 md:gap-3 hover:opacity-80 transition-opacity group">
+          <img src="/stillheart-logo.png" alt="Still Heart logo" class="w-8 h-8 md:w-10 md:h-10 lg:w-11 lg:h-11 opacity-90 group-hover:opacity-100 transition-opacity" />
+          <span class="text-lg md:text-xl lg:text-2xl font-serif text-[#C6A45E]">Still Heart Psychology</span>
+        </a>
+        <div class="desktop-nav hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a href="/" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">HOME</a>
+          <a href="/offerings" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">OFFERINGS</a>
+          <div class="relative nav-about-group">
+            <button class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200 flex items-center gap-1">
+              ABOUT
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="nav-dropdown">
+              <a href="/about">Meet Me</a>
+              <a href="/approach">Approach</a>
+              <a href="/pricing">Pricing &amp; Policies</a>
+            </div>
+          </div>
+          <a href="/blog" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] nav-link-active">WRITINGS</a>
+          <a href="/contact" class="text-xs lg:text-sm tracking-widest text-[#C6A45E] hover:opacity-70 transition-all duration-200">CONTACT</a>
+        </div>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex flex-col py-6 px-6 space-y-2">
+          <a href="/" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">HOME</a>
+          <a href="/offerings" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">OFFERINGS</a>
+          <div class="border-b border-gray-100">
+            <div class="text-xs tracking-widest text-gray-400 py-2 pl-4">ABOUT</div>
+            <a href="/about" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Meet Me</a>
+            <a href="/approach" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Approach</a>
+            <a href="/pricing" class="text-sm tracking-wide py-3 block text-gray-600 hover:text-[#C6A45E] pl-6">Pricing &amp; Policies</a>
+          </div>
+          <a href="/blog" class="text-sm tracking-widest py-4 border-b border-gray-100 text-[#C6A45E] font-medium border-l-2 border-[#A98786] pl-4">WRITINGS</a>
+          <a href="/contact" class="text-sm tracking-widest py-4 border-b border-gray-100 text-gray-600 hover:text-[#C6A45E] pl-4">CONTACT</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="h-[50vh] md:h-[60vh] relative flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="/writings/trigger.webp" alt="Triggers Are Invitations" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-[#FAF8F4]/30 pointer-events-none"></div>
+    </div>
+    <div class="relative z-10 text-center px-6 hero-fade-in">
+      <h1 class="text-2xl md:text-3xl lg:text-4xl font-serif text-[#595643] mb-4 leading-[1.2] max-w-3xl mx-auto">Triggers Are Invitations, Not Proof You&rsquo;re Broken</h1>
+    </div>
+  </section>
+
+  <!-- Article Content -->
+  <article class="container mx-auto max-w-3xl px-6 pt-16 pb-20 fade-in-section">
+    <div class="space-y-8 text-[#595643] text-[15px] md:text-base leading-relaxed">
+
+      <p>
+        When something triggers you &mdash; a tone of voice, a silence, a look on someone&rsquo;s face &mdash; the impulse is often to judge yourself for reacting. <em>Why did I get so upset? What&rsquo;s wrong with me?</em>
+      </p>
+
+      <p>
+        But what if the trigger isn&rsquo;t proof that something is wrong with you? What if it is a signal &mdash; a kind of invitation &mdash; from a tender, unhealed place inside that is asking to be met?
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">What Triggers Actually Are</h2>
+
+      <p>
+        A trigger is a moment where the present touches something unresolved from the past. Your nervous system recognises a pattern &mdash; perhaps of danger, rejection, abandonment, or helplessness &mdash; and responds as though the original experience is happening again.
+      </p>
+
+      <p>
+        This is not a character flaw. It is the nervous system doing exactly what it was designed to do: protect you. The response may be disproportionate to the current situation, but it is perfectly proportionate to what happened before.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">The Invitation</h2>
+
+      <p>
+        When we can begin to see triggers not as evidence of brokenness, but as doorways into our own unmet pain, something shifts. Instead of asking <em>&ldquo;What&rsquo;s wrong with me?&rdquo;</em>, we can begin to ask <em>&ldquo;What inside me is asking for attention?&rdquo;</em>
+      </p>
+
+      <p>
+        This is not about excusing reactive behaviour or bypassing accountability. It is about creating a relationship with yourself that includes curiosity rather than only criticism.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">A Trauma-Informed Lens</h2>
+
+      <p>
+        From a trauma-informed perspective, reactivity makes sense. When the body has experienced overwhelm &mdash; especially in childhood, when there were fewer resources to cope &mdash; it encodes those experiences as implicit memory. The body remembers what the mind may have forgotten.
+      </p>
+
+      <p>
+        A loud voice might activate a freeze response. A perceived withdrawal might spark panic. Not because you are &ldquo;too sensitive&rdquo;, but because your system learned, at some point, that these things were genuinely threatening.
+      </p>
+
+      <h2 class="text-xl md:text-2xl font-serif text-[#595643] pt-4">Working With Triggers</h2>
+
+      <p>
+        Learning to work with triggers rather than against them is one of the most compassionate things you can do for yourself. Some gentle starting points:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-3">
+        <li><strong>Pause before judging.</strong> Notice what&rsquo;s happening in your body before your mind tries to make sense of it.</li>
+        <li><strong>Name the feeling, not just the story.</strong> &ldquo;I feel afraid&rdquo; is different from &ldquo;They don&rsquo;t care about me.&rdquo;</li>
+        <li><strong>Orient to the present.</strong> Remind yourself: <em>I am here. I am safe right now.</em></li>
+        <li><strong>Be curious about the age of the feeling.</strong> Does this feel old? Does it belong to a younger version of you?</li>
+        <li><strong>Seek support.</strong> You don&rsquo;t have to navigate this alone. A safe therapeutic relationship can help you explore these places at a pace that feels right.</li>
+      </ul>
+
+      <div class="h-px bg-gradient-to-r from-transparent via-[#A98786]/20 to-transparent my-10"></div>
+
+      <p class="text-center italic text-[#8C8779]">
+        Your triggers are not your enemy. They are messengers. And when you learn to listen, they can guide you toward the parts of yourself that are still waiting to be held.
+      </p>
+
+    </div>
+
+    <!-- Back to Blog -->
+    <div class="mt-16 text-center">
+      <a href="/blog" class="inline-flex items-center text-[#A98786] text-sm uppercase tracking-[0.16em] hover:text-[#8C8779] transition-colors duration-300 font-medium">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        Back to Writings
+      </a>
+    </div>
+  </article>
+
+  <!-- Footer -->
+  <footer class="bg-[#F5F1E8]">
+    <div class="container mx-auto px-6 md:px-8 lg:px-12 max-w-7xl py-10 md:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-12 mb-8">
+        <div class="flex flex-col space-y-2 text-sm text-[#595643]">
+          <a href="/">Home</a>
+          <a href="/offerings">Offerings</a>
+          <a href="/about">About</a>
+          <a href="/approach">Approach</a>
+          <a href="/contact">Contact</a>
+        </div>
+        <div class="flex flex-col items-center text-center space-y-3">
+          <img src="/stillheart-logo.png" alt="Still Heart Logo" class="h-12 w-auto" />
+          <p class="text-sm text-[#595643] uppercase tracking-wider">Still Heart | Online Psychology Services</p>
+          <p class="text-xs text-[#8C8779]">AHPRA Registration: PSY0002548169</p>
+          <p class="text-xs text-[#8C8779]">&copy; 2026 Still Heart Psychology</p>
+        </div>
+        <div class="text-sm text-right text-[#595643] space-y-2">
+          <p class="text-xs leading-relaxed mb-3">
+            Still Heart Psychology is not a crisis service. For emergencies, please call <strong>000</strong>. For crisis support, please call:
+          </p>
+          <div class="space-y-2 text-xs">
+            <div><strong>Beyond Blue</strong>: <strong>1300 22 4636</strong> or <a href="https://www.beyondblue.org.au/get-support/get-immediate-support" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a></div>
+            <div><strong>Lifeline</strong>: <strong>13 11 14</strong> or <a href="https://www.lifeline.org.au/crisis-chat/" target="_blank" rel="noopener noreferrer" class="text-[#A98786] hover:underline font-bold">chat online</a></div>
+            <div><strong>Suicide Call Back Service</strong>: <strong>1300 659 467</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-[#D4C9B8] pt-6">
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs text-[#8C8779]">
+          <a href="/privacy">Privacy Policy</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/terms">Terms of Service</a>
+          <span class="text-[#D4C9B8]">&bull;</span>
+          <a href="/credits">Image Credits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent -->
+  <div id="cookie-consent" class="cookie-consent" style="display:none;">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex-1">
+          <p class="text-sm text-[#595643] leading-relaxed">
+            We use cookies to improve your experience and understand how our website is used. By continuing to use this site, you consent to our use of cookies. <a href="/privacy" class="text-[#A98786] hover:underline ml-1">Learn more</a>
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button id="cookie-decline" class="btn-decline">Decline</button>
+          <button id="cookie-accept" class="btn-accept">Accept</button>
+          <button id="cookie-close" class="btn-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+/* ==========================================================
+   STILL HEART GUIDED EXPLORATIONS
+   PRINT
+   ========================================================== */
+
+@media print {
+
+    @page{
+        size:A4;
+        margin:18mm;
+    }
+
+    html,
+    body{
+        background:white !important;
+    }
+
+    .ge-nav,
+    .ge-button,
+    .ge-screen-only{
+        display:none !important;
+    }
+
+    .ge-page{
+        display:block !important;
+        min-height:auto;
+        page-break-after:always;
+        animation:none !important;
+    }
+
+    .ge-page:last-child{
+        page-break-after:auto;
+    }
+
+    .ge-content{
+        max-width:none;
+        padding:0;
+    }
+
+    .ge-footer{
+        margin-top:20mm;
+        border-top:1px solid var(--gold-soft);
+        padding-top:6mm;
+        font-size:.8rem;
+    }
+
+    img{
+        max-width:100%;
+        page-break-inside:avoid;
+    }
+
+    h1,h2,h3{
+        page-break-after:avoid;
+    }
+
+    p,li{
+        orphans:3;
+        widows:3;
+    }
+
+}

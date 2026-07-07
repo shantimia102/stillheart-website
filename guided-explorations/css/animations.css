@@ -1,0 +1,180 @@
+/* ==========================================================
+   STILL HEART GUIDED EXPLORATIONS
+   ANIMATIONS
+   ========================================================== */
+
+/* ---------------------------------------
+   Fade in
+--------------------------------------- */
+
+@keyframes pageIn {
+
+    from {
+        opacity:0;
+        transform:translateY(12px);
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ---------------------------------------
+   Fade out
+--------------------------------------- */
+
+@keyframes pageOut {
+
+    from {
+        opacity:1;
+        transform:translateY(0);
+    }
+
+    to {
+        opacity:0;
+        transform:translateY(-10px);
+    }
+
+}
+
+/* ---------------------------------------
+   Gentle page turn
+--------------------------------------- */
+
+@keyframes pageTurnIn {
+
+    from {
+
+        opacity:0;
+
+        transform:
+            perspective(1800px)
+            rotateY(6deg)
+            translateX(24px);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:
+            perspective(1800px)
+            rotateY(0deg)
+            translateX(0);
+
+    }
+
+}
+
+@keyframes pageTurnOut {
+
+    from {
+
+        opacity:1;
+
+        transform:
+            perspective(1800px)
+            rotateY(0deg)
+            translateX(0);
+
+    }
+
+    to {
+
+        opacity:0;
+
+        transform:
+            perspective(1800px)
+            rotateY(-6deg)
+            translateX(-24px);
+
+    }
+
+}
+
+/* ---------------------------------------
+   Default page animation
+--------------------------------------- */
+
+.ge-page.is-entering{
+
+    animation:
+        pageTurnIn .7s var(--ease) forwards;
+
+}
+
+.ge-page.is-leaving{
+
+    animation:
+        pageTurnOut .45s ease forwards;
+
+}
+
+/* ---------------------------------------
+   Buttons
+--------------------------------------- */
+
+.ge-button{
+
+    transition:
+        background .25s ease,
+        border-color .25s ease,
+        color .25s ease,
+        transform .25s ease;
+
+}
+
+.ge-button:hover{
+
+    transform:translateY(-1px);
+
+}
+
+.ge-button:active{
+
+    transform:translateY(0);
+
+}
+
+/* ---------------------------------------
+   Cards
+--------------------------------------- */
+
+.ge-option{
+
+    transition:
+        background .25s ease,
+        border-color .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+
+}
+
+.ge-option:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 24px rgba(0,0,0,.06);
+
+}
+
+/* ---------------------------------------
+   Accessibility
+--------------------------------------- */
+
+@media (prefers-reduced-motion: reduce){
+
+    *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}

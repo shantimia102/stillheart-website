@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reconnecting with Yourself | Still Heart Guided Exploration</title>
+
+  <link rel="stylesheet" href="../css/foundation.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/print.css">
+
+  <style>
+    .ge-page { display:none; }
+    .ge-page.is-active { display:flex; }
+
+    .memory-grid,
+    .quality-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+      gap:.8rem;
+      margin:1.6rem auto 0;
+      max-width:760px;
+    }
+
+    .ge-note {
+      max-width:42rem;
+      margin:2rem auto 0;
+      padding:1.2rem 1.4rem;
+      border-left:2px solid var(--gold);
+      background:rgba(255,255,255,.34);
+      border-radius:0 18px 18px 0;
+      color:var(--text-soft);
+      font-size:1rem;
+      line-height:1.8;
+    }
+
+    .ge-report {
+      display:none;
+      max-width:820px;
+      margin:0 auto;
+      padding:3rem;
+      background:var(--paper-warm);
+      border-radius:var(--radius-card);
+      box-shadow:var(--shadow);
+    }
+
+    .ge-report.is-visible { display:block; }
+
+    .report-section {
+      margin-top:2.2rem;
+      padding-top:1.4rem;
+      border-top:1px solid var(--line);
+    }
+
+    .report-section h2 {
+      font-family:var(--font-heading);
+      font-size:2rem;
+      font-weight:400;
+      margin:0 0 1rem;
+    }
+
+    .report-list {
+      padding-left:1.2rem;
+      line-height:1.8;
+    }
+
+    .report-empty {
+      color:var(--text-soft);
+      font-style:italic;
+    }
+
+    @media print {
+      body * { visibility:hidden; }
+      #reflectionReport, #reflectionReport * { visibility:visible; }
+      #reflectionReport {
+        display:block !important;
+        position:absolute;
+        left:0;
+        top:0;
+        width:100%;
+        box-shadow:none;
+        border-radius:0;
+        padding:0;
+        background:white;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<div class="ge-shell">
+
+  <!-- Cover -->
+  <section class="ge-page is-active">
+    <div class="ge-frame">
+      <main class="ge-hero">
+        <div class="ge-hero-image flip">
+          <img src="../assets/images/reconnecting-hero.png" alt="A person sitting quietly in warm morning light.">
+        </div>
+
+        <div class="ge-hero-text">
+          <div class="ge-eyebrow">Still Heart Guided Exploration</div>
+          <h1 class="ge-title">Reconnecting with Yourself</h1>
+          <p class="ge-lead">Exploring the people, places and experiences that help you feel most like yourself.</p>
+          <div class="ge-rule"></div>
+          <div class="ge-nav">
+            <button class="ge-button primary" onclick="GENext()">Begin</button>
+          </div>
+        </div>
+      </main>
+
+      <footer class="ge-footer">
+        <img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart">
+        <span>Still Heart Psychology</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Arriving -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">Arriving</div>
+        <h1 class="ge-heading">A little space</h1>
+        <p class="ge-lead">What would help you arrive today?</p>
+
+        <textarea id="arriving" data-report="arriving" class="ge-textarea" placeholder="Perhaps a favourite drink, a quiet room, fresh air, a blanket, a pet nearby, or simply a few unhurried moments..."></textarea>
+
+        <div class="ge-rule"></div>
+
+        <p>This is simply an invitation to spend a little time with yourself.</p>
+        <p>If you can, choose a time when you will not be interrupted for a little while.</p>
+        <p>Simply notice what would help this feel like a kind place to spend a little time with yourself.</p>
+
+        <div class="ge-options" aria-label="Arrival suggestions">
+          <div class="ge-option">Put your phone on Do Not Disturb</div>
+          <div class="ge-option">Make yourself a favourite drink</div>
+          <div class="ge-option">Wear something comfortable</div>
+          <div class="ge-option">Sit somewhere peaceful</div>
+          <div class="ge-option">Open a window</div>
+          <div class="ge-option">Wrap yourself in a blanket</div>
+          <div class="ge-option">Invite your pet to join you</div>
+          <div class="ge-option">Light a candle</div>
+          <div class="ge-option">Enjoy a favourite scent</div>
+          <div class="ge-option">Something else</div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="ge-nav">
+          <button class="ge-button secondary" onclick="GEBack()">Back</button>
+          <button class="ge-button primary" onclick="GENext()">I'm here</button>
+        </div>
+        <div class="ge-footer">
+          <img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart">
+          <span>Still Heart Psychology</span>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Beginning -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">Beginning</div>
+        <h1 class="ge-heading">There is nothing to figure out.</h1>
+        <p class="ge-lead">This is simply an invitation to spend a little time with yourself.</p>
+        <div class="ge-rule"></div>
+        <p>Sometimes remembering begins immediately.</p>
+        <p>Sometimes it arrives gently.</p>
+      </main>
+      <footer>
+        <div class="ge-nav">
+          <button class="ge-button secondary" onclick="GEBack()">Back</button>
+          <button class="ge-button primary" onclick="GENext()">Continue</button>
+        </div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Childhood invitation -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">Remembering</div>
+        <h1 class="ge-heading">Begin with the younger you.</h1>
+        <p class="ge-lead">When you were young, what did you naturally find yourself doing?</p>
+        <p>Look for ordinary moments. Small fascinations. Repeated choices. The things you kept returning to.</p>
+      </main>
+      <footer>
+        <div class="ge-nav">
+          <button class="ge-button secondary" onclick="GEBack()">Back</button>
+          <button class="ge-button primary" onclick="GENext()">Continue</button>
+        </div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Childhood options -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content wide ge-centred">
+        <div class="ge-eyebrow">Childhood clues</div>
+        <h1 class="ge-heading">What feels familiar?</h1>
+        <p class="ge-lead">Select anything that carries even a small sense of recognition.</p>
+
+        <div class="memory-grid">
+          <button class="ge-option" data-group="childhood" data-value="making things">Making things</button>
+          <button class="ge-option" data-group="childhood" data-value="building or fixing">Building or fixing</button>
+          <button class="ge-option" data-group="childhood" data-value="being outside">Being outside</button>
+          <button class="ge-option" data-group="childhood" data-value="animals">Animals</button>
+          <button class="ge-option" data-group="childhood" data-value="books or stories">Books or stories</button>
+          <button class="ge-option" data-group="childhood" data-value="music or singing">Music or singing</button>
+          <button class="ge-option" data-group="childhood" data-value="movement or sport">Movement or sport</button>
+          <button class="ge-option" data-group="childhood" data-value="drawing or colour">Drawing or colour</button>
+          <button class="ge-option" data-group="childhood" data-value="collecting things">Collecting things</button>
+          <button class="ge-option" data-group="childhood" data-value="imaginary worlds">Imaginary worlds</button>
+          <button class="ge-option" data-group="childhood" data-value="helping others">Helping others</button>
+          <button class="ge-option" data-group="childhood" data-value="quiet time alone">Quiet time alone</button>
+          <button class="ge-option" data-group="childhood" data-value="learning how things work">Learning how things work</button>
+          <button class="ge-option" data-group="childhood" data-value="making people laugh">Making people laugh</button>
+          <button class="ge-option" data-group="childhood" data-value="organising or arranging">Organising or arranging</button>
+          <button class="ge-option" data-group="childhood" data-value="something else">Something else</button>
+        </div>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Specific memory -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">One memory</div>
+        <h1 class="ge-heading">Tell me about one.</h1>
+        <p class="ge-lead">Choose one memory, activity or clue that feels worth staying with for a moment.</p>
+        <label for="memoryOne">What was happening?</label>
+        <textarea id="memoryOne" data-report="memoryOne" class="ge-textarea"></textarea>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Felt sense -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">The feeling inside it</div>
+        <h1 class="ge-heading">What did it give you?</h1>
+        <p class="ge-lead">Look beneath the activity itself.</p>
+        <label for="feltSense">Was there freedom, absorption, beauty, curiosity, connection, quiet, adventure, order, play, something else?</label>
+        <textarea id="feltSense" data-report="feltSense" class="ge-textarea"></textarea>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Qualities -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content wide ge-centred">
+        <div class="ge-eyebrow">Qualities</div>
+        <h1 class="ge-heading">Which qualities feel alive?</h1>
+        <p class="ge-lead">Select any words that seem connected to what you remembered.</p>
+        <div class="quality-grid">
+          <button class="ge-option" data-group="qualities" data-value="making">Making</button>
+          <button class="ge-option" data-group="qualities" data-value="beauty">Beauty</button>
+          <button class="ge-option" data-group="qualities" data-value="wonder">Wonder</button>
+          <button class="ge-option" data-group="qualities" data-value="nature">Nature</button>
+          <button class="ge-option" data-group="qualities" data-value="movement">Movement</button>
+          <button class="ge-option" data-group="qualities" data-value="learning">Learning</button>
+          <button class="ge-option" data-group="qualities" data-value="play">Play</button>
+          <button class="ge-option" data-group="qualities" data-value="connection">Connection</button>
+          <button class="ge-option" data-group="qualities" data-value="helping">Helping</button>
+          <button class="ge-option" data-group="qualities" data-value="quiet">Quiet</button>
+          <button class="ge-option" data-group="qualities" data-value="freedom">Freedom</button>
+          <button class="ge-option" data-group="qualities" data-value="order">Order</button>
+          <button class="ge-option" data-group="qualities" data-value="adventure">Adventure</button>
+          <button class="ge-option" data-group="qualities" data-value="care">Care</button>
+          <button class="ge-option" data-group="qualities" data-value="something else">Something else</button>
+        </div>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Present life -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">Today</div>
+        <h1 class="ge-heading">Where does this still appear?</h1>
+        <p class="ge-lead">Even quietly. Even in small ways.</p>
+        <label for="presentLife">Where do these qualities already appear in your life?</label>
+        <textarea id="presentLife" data-report="presentLife" class="ge-textarea"></textarea>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Room for -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">A little more room</div>
+        <h1 class="ge-heading">Choose one thread.</h1>
+        <p class="ge-lead">Which quality would you like to make a little more room for?</p>
+        <label for="chosenThread">Name one quality, activity or thread.</label>
+        <input id="chosenThread" data-report="chosenThread" class="ge-input" type="text">
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Experiment -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content narrow ge-centred">
+        <div class="ge-eyebrow">One small expression</div>
+        <h1 class="ge-heading">What might that look like?</h1>
+        <p class="ge-lead">Keep it small enough to feel possible.</p>
+        <label for="smallExpression">This week, one small expression of this could be...</label>
+        <textarea id="smallExpression" data-report="smallExpression" class="ge-textarea"></textarea>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="GENext()">Continue</button></div>
+        <div class="ge-footer"><img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart"><span>Still Heart Psychology</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Report -->
+  <section class="ge-page">
+    <div class="ge-frame">
+      <main class="ge-content wide">
+        <div class="ge-report is-visible" id="reflectionReport">
+          <div class="ge-eyebrow">Still Heart Psychology</div>
+          <h1 class="ge-heading">Your Reflection</h1>
+          <p>This reflection has been created from the responses you shared during today's Guided Exploration.</p>
+          <p>It offers a gentle record of what felt important today. You may find it helpful to return to it from time to time, or to bring it into a conversation with your therapist.</p>
+
+          <div class="report-section">
+            <h2>Making space</h2>
+            <div id="r-arriving" class="report-empty">No response added.</div>
+          </div>
+
+          <div class="report-section">
+            <h2>Moments you remembered</h2>
+            <div id="r-memoryOne" class="report-empty">No response added.</div>
+          </div>
+
+          <div class="report-section">
+            <h2>What those moments gave you</h2>
+            <div id="r-feltSense" class="report-empty">No response added.</div>
+          </div>
+
+          <div class="report-section">
+            <h2>Childhood clues</h2>
+            <ul id="r-childhood" class="report-list"></ul>
+          </div>
+
+          <div class="report-section">
+            <h2>Qualities that appeared</h2>
+            <ul id="r-qualities" class="report-list"></ul>
+          </div>
+
+          <div class="report-section">
+            <h2>Where this appears today</h2>
+            <div id="r-presentLife" class="report-empty">No response added.</div>
+          </div>
+
+          <div class="report-section">
+            <h2>One thread to make room for</h2>
+            <div id="r-chosenThread" class="report-empty">No response added.</div>
+          </div>
+
+          <div class="report-section">
+            <h2>One small expression</h2>
+            <div id="r-smallExpression" class="report-empty">No response added.</div>
+          </div>
+
+          <div class="ge-footer">
+            <img src="../assets/logos/still-heart-logo-gold.png" alt="Still Heart">
+            <span>Still Heart Psychology</span>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <div class="ge-nav"><button class="ge-button secondary" onclick="GEBack()">Back</button><button class="ge-button primary" onclick="buildReconnectingReport(); GEPrint();">Print reflection</button></div>
+      </footer>
+    </div>
+  </section>
+
+</div>
+
+<script src="../js/navigation.js"></script>
+<script src="../js/storage.js"></script>
+<script src="../js/report.js"></script>
+<script src="../js/print.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    ["arriving","memoryOne","feltSense","presentLife","chosenThread","smallExpression"].forEach(bindInput);
+    bindCheckbox("childhood");
+    bindCheckbox("qualities");
+  });
+
+  function textValue(id){
+    const el = document.getElementById(id);
+    return el && el.value.trim() ? el.value.trim() : "No response added.";
+  }
+
+  function putText(targetId, value){
+    const target = document.getElementById(targetId);
+    target.textContent = value;
+    target.classList.toggle("report-empty", value === "No response added.");
+  }
+
+  function putList(targetId, values){
+    const target = document.getElementById(targetId);
+    target.innerHTML = "";
+    if(!values || values.length === 0){
+      const li = document.createElement("li");
+      li.textContent = "No selections added.";
+      li.className = "report-empty";
+      target.appendChild(li);
+      return;
+    }
+    values.forEach(value => {
+      const li = document.createElement("li");
+      li.textContent = value.charAt(0).toUpperCase() + value.slice(1);
+      target.appendChild(li);
+    });
+  }
+
+  function buildReconnectingReport(){
+    putText("r-arriving", textValue("arriving"));
+    putText("r-memoryOne", textValue("memoryOne"));
+    putText("r-feltSense", textValue("feltSense"));
+    putText("r-presentLife", textValue("presentLife"));
+    putText("r-chosenThread", textValue("chosenThread"));
+    putText("r-smallExpression", textValue("smallExpression"));
+    putList("r-childhood", Storage.load("childhood", []));
+    putList("r-qualities", Storage.load("qualities", []));
+  }
+
+  document.addEventListener("click", (event) => {
+    if(event.target && event.target.matches(".ge-button")){
+      buildReconnectingReport();
+    }
+  });
+</script>
+
+</body>
+</html>
